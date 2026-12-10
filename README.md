@@ -12,4 +12,4 @@ estimate per use (coding, general) with its interval and the scores it rests on.
 Public key: `bc22927920d9d84766c787ece40d124f53988dded963834494b034e9f4da08a2`
 
 A job rebuilds it every day from Hugging Face, Epoch AI, LMArena, BFCL and the scores the makers publish. A day whose
-changes are too large to publish unread waits here as a pull request until someone reviews it.
+changes are too large to publish unread waits here as a pull request (branch `held/<day>`) until someone reviews it.
