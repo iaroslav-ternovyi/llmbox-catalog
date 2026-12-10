@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T14:41:37Z",
+ "built": "2026-12-10T21:44:54Z",
  "models": [
   {
    "model": "google/medgemma-2-E4B-it",
@@ -21,20 +21,15 @@
     "lmstudio-community/Inkling-2-Mini-GGUF",
     "ggml-org/Inkling-2-Mini-GGUF",
     "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "oracomputing/Inkling-2-Mini-Ora-GGUF",
     "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "oracomputing/Inkling-2-Mini-Ora-GGUF",
     "huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF",
-    "DavidAU/Inkling-2-Mini-26B-A1.5B-Warp-Speed-DECKARD-Heretic-Turbo-Brilliance-V2.0-50X-GGUF",
     "OBLITERATUS/Inkling-2-Mini-OBLITERATED",
-    "jakemannix/Inkling-2-Mini-Compressed-GGUF",
-    "ccore/Inkling-2-Mini-3D-Trace-Reconstructor",
-    "kaitchup/Inkling-2-Mini-chimachima-kaiPTQ",
-    "datayoda/Inkling-2-Mini-Swift-loom",
-    "SC117/Inkling-2-Mini-abliterated-FIT-GGUF",
+    "DavidAU/Inkling-2-Mini-26B-A1.5B-Warp-Speed-DECKARD-Heretic-Turbo-Brilliance-V2.0-50X-GGUF",
     "AtomicChat/Inkling-2-Mini-GGUF",
     "Abiray/Inkling-2-Mini-Uncensored-GGUF",
-    "jimbothigpen/Inkling-2-Mini-Caveling-Abliterated-GSQ-RCO-GGUF",
     "Abiray/Inkling-2-Mini-Unbound-Uncensored-v3.1-GSQ-RCO-GGUF",
+    "jimbothigpen/Inkling-2-Mini-Caveling-Abliterated-GSQ-RCO-GGUF",
     "metazero/Inkling-2-Mini-pi-adapted-GSQ-RCO-GGUF"
    ],
    "why": "the header of Inkling-2-Mini-Q4_K_L.gguf does not parse"
@@ -191,8 +186,7 @@
    "model": "EssentialAI/rnj-1-instruct",
    "kind": "release",
    "repos": [
-    "unsloth/rnj-1-instruct-GGUF",
-    "lmstudio-community/rnj-1-instruct-GGUF"
+    "unsloth/rnj-1-instruct-GGUF"
    ],
    "why": "essentialai is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
   },
@@ -207,20 +201,12 @@
    "why": "allenai is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
   },
   {
-   "model": "zai-org/GLM-4.6V-Flash",
-   "kind": "release",
-   "repos": [
-    "unsloth/GLM-4.6V-Flash-GGUF",
-    "lmstudio-community/GLM-4.6V-Flash-GGUF",
-    "ggml-org/GLM-4.6V-Flash-GGUF"
-   ],
-   "why": "no packaged file has the release's architecture glm4 and 10.3B parameters"
-  },
-  {
    "model": "zgcagi/ZGCM-1.5-27B",
    "kind": "release",
    "repos": [
-    "bartowski/zgcagi_ZGCM-1.5-27B-GGUF"
+    "bartowski/zgcagi_ZGCM-1.5-27B-GGUF",
+    "mradermacher/ZGCM-1.5-27B-i1-GGUF",
+    "mradermacher/ZGCM-1.5-27B-GGUF"
    ],
    "why": "zgcagi is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
   },
@@ -345,6 +331,14 @@
     "bartowski/Teriminal-RSI_Terminal-RSI-27B-GGUF"
    ],
    "why": "teriminal-rsi is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+  },
+  {
+   "model": "Aleph-Alpha/Kolibri-1",
+   "kind": "release",
+   "repos": [
+    "bartowski/Kolibri-1-GGUF"
+   ],
+   "why": "aleph-alpha is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
   },
   {
    "model": "TheDrummer/Behemoth-X-123B-v2.2",
@@ -529,6 +523,56 @@
    "why": "no file of 2 bits per weight or more from a trusted uploader"
   },
   {
+   "model": "gatitolabs/gatita-z1",
+   "kind": "release",
+   "repos": [
+    "mradermacher/gatita-z1-GGUF"
+   ],
+   "why": "gatitolabs is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+  },
+  {
+   "model": "philbert440/rivet-1",
+   "kind": "release",
+   "repos": [
+    "mradermacher/rivet-1-i1-GGUF",
+    "mradermacher/rivet-1-GGUF"
+   ],
+   "why": "philbert440 is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+  },
+  {
+   "model": "ForeverBlue/ScaleEarth",
+   "kind": "release",
+   "repos": [
+    "mradermacher/ScaleEarth-GGUF"
+   ],
+   "why": "foreverblue is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+  },
+  {
+   "model": "microsoft/Mage-VL",
+   "kind": "release",
+   "repos": [
+    "mradermacher/Mage-VL-i1-GGUF",
+    "mradermacher/Mage-VL-GGUF"
+   ],
+   "why": "microsoft is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+  },
+  {
+   "model": "cortex-ai-nova/NOVA-Tendo-5.5",
+   "kind": "release",
+   "repos": [
+    "mradermacher/NOVA-Tendo-5.5-GGUF"
+   ],
+   "why": "cortex-ai-nova is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+  },
+  {
+   "model": "rajarshisomvanshi/DexAI-3.6",
+   "kind": "release",
+   "repos": [
+    "mradermacher/DexAI-3.6-GGUF"
+   ],
+   "why": "rajarshisomvanshi is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+  },
+  {
    "model": "Yrkelia/UnslopSmall-22B-v1-bf16-v1",
    "kind": "release",
    "repos": [
@@ -614,88 +658,6 @@
    "why": "flintglass is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
   },
   {
-   "model": "vedantjadhav701/Vidya-4B-v1",
-   "kind": "release",
-   "repos": [
-    "mradermacher/Vidya-4B-v1-GGUF"
-   ],
-   "why": "vedantjadhav701 is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "Yrkelia/Cydonian-Gutenberg-22B-bf16",
-   "kind": "release",
-   "repos": [
-    "mradermacher/Cydonian-Gutenberg-22B-bf16-i1-GGUF",
-    "mradermacher/Cydonian-Gutenberg-22B-bf16-GGUF"
-   ],
-   "why": "yrkelia is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "moolvylabs/Morphy1.1-Chat-3B",
-   "kind": "release",
-   "repos": [
-    "mradermacher/Morphy1.1-Chat-3B-i1-GGUF",
-    "mradermacher/Morphy1.1-Chat-3B-GGUF"
-   ],
-   "why": "moolvylabs is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "asterbraid/sedweave-7b",
-   "kind": "release",
-   "repos": [
-    "mradermacher/sedweave-7b-i1-GGUF"
-   ],
-   "why": "asterbraid is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "flintglass/GPT-OSS-20B-PrismVerify",
-   "kind": "release",
-   "repos": [
-    "mradermacher/GPT-OSS-20B-PrismVerify-GGUF"
-   ],
-   "why": "flintglass is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "RMDWLLC/Jah-9.0",
-   "kind": "release",
-   "repos": [
-    "mradermacher/Jah-9.0-GGUF"
-   ],
-   "why": "rmdwllc is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "An-Xiao/QUAKE-CD",
-   "kind": "release",
-   "repos": [
-    "mradermacher/QUAKE-CD-GGUF"
-   ],
-   "why": "an-xiao is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "laolida-w/GAR-Lite-9B",
-   "kind": "release",
-   "repos": [
-    "mradermacher/GAR-Lite-9B-i1-GGUF"
-   ],
-   "why": "laolida-w is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "cloud-ru-tech/Guardrail-Censor-8B",
-   "kind": "release",
-   "repos": [
-    "mradermacher/Guardrail-Censor-8B-GGUF"
-   ],
-   "why": "cloud-ru-tech is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "Yrkelia/Weird-Magnum-Diamond-24B",
-   "kind": "release",
-   "repos": [
-    "mradermacher/Weird-Magnum-Diamond-24B-i1-GGUF"
-   ],
-   "why": "yrkelia is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
    "model": "thinkingmachines/TML-d24-varloop-research",
    "kind": "release",
    "repos": [
@@ -768,20 +730,12 @@
    "why": "no packaged file has the release's architecture glm4 and 0.0B parameters"
   },
   {
-   "model": "ibm-granite/granite-vision-5.0-4b",
+   "model": "zai-org/GLM-4.6V-Flash",
    "kind": "release",
    "repos": [
-    "ibm-granite/granite-vision-5.0-4b-GGUF"
+    "ggml-org/GLM-4.6V-Flash-GGUF"
    ],
-   "why": "no packaged file has the release's architecture granite and 4.0B parameters"
-  },
-  {
-   "model": "AtomicChat/MiniCPM5-15B-A2.5B",
-   "kind": "release",
-   "repos": [
-    "AtomicChat/MiniCPM5-15B-A2.5B"
-   ],
-   "why": "atomicchat is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+   "why": "no packaged file has the release's architecture glm4 and 10.3B parameters"
   },
   {
    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -793,6 +747,14 @@
    "why": "no GGUF by the maker or a named packager"
   },
   {
+   "model": "SakuraLLM/Sakura-14B-Qwen3-v2.0beta1",
+   "kind": "release",
+   "repos": [
+    "SakuraLLM/Sakura-14B-Qwen3-v2.0beta1-GGUF"
+   ],
+   "why": "sakurallm is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+  },
+  {
    "model": "facebook/MobileLLM-R2-2.5B",
    "kind": "release",
    "repos": [
@@ -801,12 +763,36 @@
    "why": "facebook is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
   },
   {
-   "model": "SakuraLLM/Sakura-14B-Qwen3-v2.0beta1",
+   "model": "ibm-granite/granite-vision-5.0-4b",
    "kind": "release",
    "repos": [
-    "SakuraLLM/Sakura-14B-Qwen3-v2.0beta1-GGUF"
+    "ibm-granite/granite-vision-5.0-4b-GGUF"
    ],
-   "why": "sakurallm is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+   "why": "no packaged file has the release's architecture granite and 4.0B parameters"
+  },
+  {
+   "model": "FINAL-Bench/POCKET-Darwin-35B-ZTC-ColdWeight",
+   "kind": "release",
+   "repos": [
+    "FINAL-Bench/POCKET-Darwin-35B-ZTC-ColdWeight"
+   ],
+   "why": "no file of 2 bits per weight or more from a trusted uploader"
+  },
+  {
+   "model": "Qwen/Qwen3-VL-4B-Instruct",
+   "kind": "release",
+   "repos": [
+    "turintech/Qwen3-VL-4B-Instruct-Artemis-GGUF"
+   ],
+   "why": "no GGUF by the maker or a named packager"
+  },
+  {
+   "model": "openbmb/MiniCPM-o-4_5",
+   "kind": "release",
+   "repos": [
+    "openbmb/MiniCPM-o-4_5-gguf"
+   ],
+   "why": "no packaged file has the release's architecture qwen3 and 9.4B parameters"
   },
   {
    "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
@@ -831,14 +817,6 @@
     "Xylolabs/Sophon-Realtime-4B-Flash-GGUF"
    ],
    "why": "adventists-ai is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
-  },
-  {
-   "model": "google/translategemma-4b-it",
-   "kind": "release",
-   "repos": [
-    "mradermacher/translategemma-4b-it-GGUF"
-   ],
-   "why": "no packaged file has the release's architecture gemma3 and 4.3B parameters"
   },
   {
    "model": "tencent/Hy-MT2-7B",
@@ -879,22 +857,6 @@
     "engmauriciodias33/aura-fleet-gguf-part2"
    ],
    "why": "a GGUF upload with no model weights behind it, so no maker's release it was made from"
-  },
-  {
-   "model": "OpenMOSS-Team/MOSS-Music-8B-Instruct",
-   "kind": "release",
-   "repos": [
-    "nerualdreming/MOSS-Music-8B-Instruct-GGUF"
-   ],
-   "why": "no GGUF by the maker or a named packager"
-  },
-  {
-   "model": "openbmb/MiniCPM-o-4_5",
-   "kind": "release",
-   "repos": [
-    "openbmb/MiniCPM-o-4_5-gguf"
-   ],
-   "why": "no packaged file has the release's architecture qwen3 and 9.4B parameters"
   },
   {
    "model": "ai-sage/GigaChat3.1-10B-A1.8B",
@@ -1038,6 +1000,21 @@
     "g0chu/gemma-4-12B-it-qat-w4a16-ct-gguf"
    ],
    "why": "no GGUF by the maker or a named packager"
+  },
+  {
+   "model": "google/translategemma-4b-it",
+   "kind": "release",
+   "repos": [
+    "mradermacher/translategemma-4b-it-GGUF",
+    "bullerwins/translategemma-4b-it-GGUF",
+    "mradermacher/translategemma-4b-it-i1-GGUF",
+    "prithivMLmods/translategemma-4b-it-f32-GGUF",
+    "DevQuasar/google.translategemma-4b-it-GGUF",
+    "DeltaKX/translategemma-4b-it-Q4_K_M-GGUF",
+    "NikolayKozloff/translategemma-4b-it-Q8_0-GGUF",
+    "patryks1/translategemma-4b-it-Q4_K_M-GGUF"
+   ],
+   "why": "no packaged file has the release's architecture gemma3 and 4.3B parameters"
   },
   {
    "model": "ibm-granite/granite-4.1-8b-llmon-preview",
@@ -1249,6 +1226,7 @@
     "offmonreal/Ornith-1.0-35B-MaxQuality-MTP-GGUF",
     "pugant/Ornith-1.0-35B-ROCmFP4-STRIX_LEAN",
     "offmonreal/Ornith-1.0-35B-MaxQuality-iMatrix-GGUF",
+    "petr567/Ornith-1.0-35B-MTP-Strix-Halo-Hybrid-GGUF",
     "FreedomAISVR/Ornith-1.0-35B-NVFP4-GGUF",
     "KaviarLabs/Ornith-1.0-35B-UD-Q4_K_XL-MTP-GGUF"
    ],
@@ -1334,29 +1312,10 @@
    "why": "no GGUF by the maker or a named packager"
   },
   {
-   "model": "stepfun-ai/PaCoRe-8B",
-   "kind": "release",
-   "repos": [
-    "Disya/PaCoRe-8B-Q4_K_M-GGUF",
-    "MrDevolver/PaCoRe-8B-Q8_0-GGUF"
-   ],
-   "why": "no GGUF by the maker or a named packager"
-  },
-  {
    "model": "tencent/Hy4",
    "kind": "release",
    "repos": [
     "smalinin/Hy4-DFly2-GGUF"
-   ],
-   "why": "no GGUF by the maker or a named packager"
-  },
-  {
-   "model": "tencent/WeVisOne-VL-4B",
-   "kind": "release",
-   "repos": [
-    "prithivMLmods/tencent-WeVisOne-VL-4B-GGUF",
-    "netprojects/WeVisOne-VL-4B-GGUF",
-    "q81801/WeVisOne-VL-4B-GGUF"
    ],
    "why": "no GGUF by the maker or a named packager"
   },
@@ -1426,16 +1385,21 @@
    "why": "no GGUF by the maker or a named packager"
   },
   {
-   "model": "zai-org/AutoGLM-Phone-9B-Multilingual",
+   "model": "Aleph-Alpha/Bienenelfe-1.1",
    "kind": "release",
    "repos": [
-    "gannima/AutoGLM-Phone-9B-Multilingual-GGUF",
-    "mradermacher/AutoGLM-Phone-9B-Multilingual-i1-GGUF",
-    "mradermacher/AutoGLM-Phone-9B-Multilingual-GGUF",
-    "enacimie/AutoGLM-Phone-9B-Multilingual-Q4_K_M-GGUF",
-    "enacimie/AutoGLM-Phone-9B-Multilingual-Q8_0-GGUF"
+    "Aleph-Alpha/Bienenelfe-1.1-GGUF",
+    "Quantinine/Bienenelfe-1.1-Grounded-GGUF"
    ],
-   "why": "no packaged file has the release's architecture glm4 and 0.0B parameters"
+   "why": "aleph-alpha is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
+  },
+  {
+   "model": "cbarkinozer/LFM2.5-8B-A1B-Turkish-SFT",
+   "kind": "release",
+   "repos": [
+    "mradermacher/LFM2.5-8B-A1B-Turkish-SFT-GGUF"
+   ],
+   "why": "cbarkinozer is not an established maker: none of its own releases is the base of GGUFs downloaded 20,000 times"
   },
   {
    "model": "black-forest-labs/flux-3-image-klein-pup",
@@ -1537,8 +1501,7 @@
    "kind": "fine-tune",
    "repos": [
     "bartowski/Sico-GUI-4B-GGUF",
-    "mradermacher/Sico-GUI-4B-i1-GGUF",
-    "mradermacher/Sico-GUI-4B-GGUF"
+    "mradermacher/Sico-GUI-4B-i1-GGUF"
    ],
    "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
   },
@@ -1570,8 +1533,7 @@
    "model": "allenai/molmoweb2_9B",
    "kind": "fine-tune",
    "repos": [
-    "bartowski/allenai_molmoweb2_9B-GGUF",
-    "mradermacher/molmoweb2_9B-i1-GGUF"
+    "bartowski/allenai_molmoweb2_9B-GGUF"
    ],
    "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
   },
@@ -2296,20 +2258,305 @@
    "why": "names mistralai/Devstral-Small-2-24B-Instruct-2512 as its base, but its file is llama with 23.6B parameters, and Devstral-Small-2-24B-Instruct-2512 is mistral3 with 24.0B: not a fine-tune of it"
   },
   {
+   "model": "mradermacher/IteraCoder-4B-Adaptive",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/IteraCoder-4B-Adaptive-GGUF"
+   ],
+   "why": "its base IteraCompute/IteraCoder-4B-Adaptive is not a trusted release in the catalog"
+  },
+  {
+   "model": "nerdados/nerbot-sentinel-lite",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/nerbot-sentinel-lite-GGUF"
+   ],
+   "why": "its base google/gemma-4-E2B-it is not a trusted release in the catalog"
+  },
+  {
+   "model": "mradermacher/NLE-1.0-i1",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/NLE-1.0-i1-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "mradermacher/NLE-1.0",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/NLE-1.0-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "mradermacher/stet-9b-i1",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/stet-9b-i1-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "Hanlard/ProtScribe-CoT",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/ProtScribe-CoT-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "mradermacher/AQLight",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/AQLight-GGUF"
+   ],
+   "why": "its base bhnoc/AQLight is not a trusted release in the catalog"
+  },
+  {
+   "model": "mradermacher/Ministral-3-8B-Glimmer-CI",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/Ministral-3-8B-Glimmer-CI-GGUF"
+   ],
+   "why": "its base shiran-yu/Ministral-3-8B-Glimmer-CI is not a trusted release in the catalog"
+  },
+  {
+   "model": "wiltodelta/raiw-text-rewriter-9b",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/raiw-text-rewriter-9b-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "espressocheese/flipper-one-assistant-gpt-oss-120b",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/flipper-one-assistant-gpt-oss-120b-i1-GGUF",
+    "mradermacher/flipper-one-assistant-gpt-oss-120b-GGUF"
+   ],
+   "why": "its base openai/gpt-oss-120b is not a trusted release in the catalog"
+  },
+  {
+   "model": "tcmofashi/mai_replier-9b-rp",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/mai_replier-9b-rp-i1-GGUF",
+    "mradermacher/mai_replier-9b-rp-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "mradermacher/Polite",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/Polite-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "rohanarun/Super-Vision-Ministral3-8B",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/Super-Vision-Ministral3-8B-GGUF"
+   ],
+   "why": "its base mistralai/Ministral-3-8B-Instruct-2512-BF16 is not a trusted release in the catalog"
+  },
+  {
+   "model": "rohanarun/Super-Vision-Qwen3.5-9B",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/Super-Vision-Qwen3.5-9B-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "isa407-procad/ProCAD-spec-manager",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/ProCAD-spec-manager-GGUF"
+   ],
+   "why": "its base Qwen/Qwen2.5-7B-Instruct is not a trusted release in the catalog"
+  },
+  {
+   "model": "mradermacher/stet-9b",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/stet-9b-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "SGIHACK/fixit-4b-sft",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/fixit-4b-sft-GGUF"
+   ],
+   "why": "its base Qwen/Qwen3-4B-Instruct-2507 is not a trusted release in the catalog"
+  },
+  {
+   "model": "mradermacher/Attestor-6.3",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/Attestor-6.3-GGUF"
+   ],
+   "why": "its base m123yt/Attestor-6.3 is not a trusted release in the catalog"
+  },
+  {
+   "model": "zixianma/ADM-Decoder-4B",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/ADM-Decoder-4B-GGUF"
+   ],
+   "why": "its base OpenWebRL/OpenWebRL-4B-SFT is not a trusted release in the catalog"
+  },
+  {
+   "model": "manteclaw/manteclaw-32b",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/manteclaw-32b-GGUF"
+   ],
+   "why": "its base Qwen/Qwen3-32B is not a trusted release in the catalog"
+  },
+  {
+   "model": "Newbiest/AGLET",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/AGLET-GGUF"
+   ],
+   "why": "its base zstanjj/MemSifter-4B-Thinking is not a trusted release in the catalog"
+  },
+  {
+   "model": "boinisaitej/auditguard-adapt-4b",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/auditguard-adapt-4b-GGUF"
+   ],
+   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
+  },
+  {
+   "model": "HerrHruby/LOrE-MidT-9B",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/LOrE-MidT-9B-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "Nitral-AI/Inkling-2-Mini-20B-A4.20B-Uncensored",
+   "kind": "uncensored",
+   "repos": [
+    "mradermacher/Inkling-2-Mini-20B-A4.20B-Uncensored-i1-GGUF",
+    "mradermacher/Inkling-2-Mini-20B-A4.20B-Uncensored-GGUF"
+   ],
+   "why": "its base OpenUncensored/Inkling-2-Mini-Uncensored is not a trusted release in the catalog"
+  },
+  {
+   "model": "espressocheese/flipper-one-assistant-inkling-2-mini",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/flipper-one-assistant-inkling-2-mini-i1-GGUF",
+    "mradermacher/flipper-one-assistant-inkling-2-mini-GGUF"
+   ],
+   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
+  },
+  {
+   "model": "naiss-se/hemma-inkling-2-mini-v0.5",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/hemma-inkling-2-mini-v0.5-GGUF"
+   ],
+   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
+  },
+  {
+   "model": "ETME-TECH/EliasAI-7B-v3.2",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/EliasAI-7B-v3.2-GGUF"
+   ],
+   "why": "its base Qwen/Qwen2.5-7B is not a trusted release in the catalog"
+  },
+  {
+   "model": "fengpeisheng1/Qwen2-7B-Multilingual-Impish-RP",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/Qwen2-7B-Multilingual-Impish-RP-i1-GGUF",
+    "mradermacher/Qwen2-7B-Multilingual-Impish-RP-GGUF"
+   ],
+   "why": "its base Maywell/Qwen2-7B-Multilingual-RP is not a trusted release in the catalog"
+  },
+  {
+   "model": "turintech/Artemis-Decision-9B",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/Artemis-Decision-9B-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "Clobax-Creator/Dvi-Model-7B",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/Dvi-Model-7B-GGUF"
+   ],
+   "why": "its base Qwen/Qwen2.5-Coder-7B-Instruct is not a trusted release in the catalog"
+  },
+  {
+   "model": "shi-rq/CaIR_Codeforces_Qwen2.5-Coder-7B-Instruct",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/CaIR_Codeforces_Qwen2.5-Coder-7B-Instruct-GGUF"
+   ],
+   "why": "its base Qwen/Qwen2.5-Coder-7B-Instruct is not a trusted release in the catalog"
+  },
+  {
+   "model": "shi-rq/CaIR_SuperGPQA_Llama-3-8B-Instruct",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/CaIR_SuperGPQA_Llama-3-8B-Instruct-GGUF"
+   ],
+   "why": "its base meta-llama/Meta-Llama-3-8B-Instruct is not a trusted release in the catalog"
+  },
+  {
+   "model": "akhilvarsh/NitiGuard-9B",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/NitiGuard-9B-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "mradermacher/ngo-nepali-dococr-4b",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/ngo-nepali-dococr-4b-GGUF"
+   ],
+   "why": "its base nepalgetonline/ngo-nepali-dococr-4b is not a trusted release in the catalog"
+  },
+  {
+   "model": "ZeroByte-ai/Qwen3.5-4B-heretic-antislop-es",
+   "kind": "uncensored",
+   "repos": [
+    "mradermacher/Qwen3.5-4B-heretic-antislop-es-GGUF"
+   ],
+   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
+  },
+  {
+   "model": "atom-llm/atom-Qwen3-4B-Thinking-2507-full",
+   "kind": "fine-tune",
+   "repos": [
+    "mradermacher/atom-Qwen3-4B-Thinking-2507-full-GGUF"
+   ],
+   "why": "its base Qwen/Qwen3-4B-Thinking-2507 is not a trusted release in the catalog"
+  },
+  {
    "model": "AuroraSystem/Nelary-1.0-Magnesium-3B",
    "kind": "fine-tune",
    "repos": [
     "mradermacher/Nelary-1.0-Magnesium-3B-GGUF"
    ],
    "why": "its base mistralai/Ministral-3-3B-Instruct-2512 is not a trusted release in the catalog"
-  },
-  {
-   "model": "fengpeisheng1/Qwen2-7B-Multilingual-Impish-RP",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Qwen2-7B-Multilingual-Impish-RP-GGUF"
-   ],
-   "why": "its base Maywell/Qwen2-7B-Multilingual-RP is not a trusted release in the catalog"
   },
   {
    "model": "Firworks/gemma-4-E2B-pro-40L",
@@ -2352,7 +2599,7 @@
     "mradermacher/Gemma-4-20B-A4B-it-Uncensored-i1-GGUF",
     "mradermacher/Gemma-4-20B-A4B-it-Uncensored-GGUF"
    ],
-   "why": "names google/gemma-4-26B-A4B-it as its base, but its file is gemma4 with 19.5B parameters, and gemma-4-26B-A4B-it is gemma4 with 25.8B: not a fine-tune of it"
+   "why": "an upload that is not its maker's and names no base it was trained from"
   },
   {
    "model": "DavidAU/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-v2.0-50X",
@@ -2388,7 +2635,7 @@
     "mradermacher/Gemma-4-20B-A4.20B-it-Uncensored-i1-GGUF",
     "mradermacher/Gemma-4-20B-A4.20B-it-Uncensored-GGUF"
    ],
-   "why": "names google/gemma-4-26B-A4B-it as its base, but its file is gemma4 with 19.5B parameters, and gemma-4-26B-A4B-it is gemma4 with 25.8B: not a fine-tune of it"
+   "why": "an upload that is not its maker's and names no base it was trained from"
   },
   {
    "model": "ETME-TECH/EliasAI-7B-v3.1",
@@ -2836,8 +3083,7 @@
    "model": "SicariusSicariiStuff/Tiamat_70B",
    "kind": "fine-tune",
    "repos": [
-    "mradermacher/Tiamat_70B-i1-GGUF",
-    "mradermacher/Tiamat_70B-GGUF"
+    "mradermacher/Tiamat_70B-i1-GGUF"
    ],
    "why": "its base meta-llama/Llama-3.3-70B-Instruct is not a trusted release in the catalog"
   },
@@ -2863,290 +3109,9 @@
    "model": "pinkachu/Goodfellows-26B-A5.2B",
    "kind": "fine-tune",
    "repos": [
-    "mradermacher/Goodfellows-26B-A5.2B-i1-GGUF",
-    "mradermacher/Goodfellows-26B-A5.2B-GGUF"
+    "mradermacher/Goodfellows-26B-A5.2B-i1-GGUF"
    ],
    "why": "its base 26B-Suite/Gemory-26B-A4B-SOMPOA is not a trusted release in the catalog"
-  },
-  {
-   "model": "arthuryeti/Muse-Glimmer-30B-MobileGuard",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Muse-Glimmer-30B-MobileGuard-GGUF"
-   ],
-   "why": "its base meta-models/Muse-Glimmer-30B is not a trusted release in the catalog"
-  },
-  {
-   "model": "apertixai/cerno-vl-4b-v1.0",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/cerno-vl-4b-v1.0-GGUF"
-   ],
-   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
-  },
-  {
-   "model": "Ninitje/InvariantMind-Worker-v4-14B-Merged",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/InvariantMind-Worker-v4-14B-Merged-GGUF"
-   ],
-   "why": "its base Qwen/Qwen3-14B is not a trusted release in the catalog"
-  },
-  {
-   "model": "ytfsic/Qwen3.5-4B-Hindsight-Unified-v1",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Qwen3.5-4B-Hindsight-Unified-v1-GGUF"
-   ],
-   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
-  },
-  {
-   "model": "Tom09S/WikiMind-4-5B-E2B-Math",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/WikiMind-4-5B-E2B-Math-GGUF"
-   ],
-   "why": "its base unsloth/gemma-4-E2B-it is not a trusted release in the catalog"
-  },
-  {
-   "model": "wesjos/Llama-3.2-3B-HTML",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Llama-3.2-3B-HTML-GGUF"
-   ],
-   "why": "its base meta-llama/Llama-3.2-3B-Instruct is not a trusted release in the catalog"
-  },
-  {
-   "model": "SaarAI/AfriqueQwen3.5-4B-ful-sft-v1",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/AfriqueQwen3.5-4B-ful-sft-v1-i1-GGUF",
-    "mradermacher/AfriqueQwen3.5-4B-ful-sft-v1-GGUF"
-   ],
-   "why": "its base McGill-NLP/AfriqueQwen3.5-4B-50Langs-Instruct-v1 is not a trusted release in the catalog"
-  },
-  {
-   "model": "mrDayz/Mzansi-Qwen3.5-4B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Mzansi-Qwen3.5-4B-i1-GGUF",
-    "mradermacher/Mzansi-Qwen3.5-4B-GGUF"
-   ],
-   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
-  },
-  {
-   "model": "ManniX-ITA/Cyber-Tiel-Neuromancer-27B-A3B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Cyber-Tiel-Neuromancer-27B-A3B-i1-GGUF",
-    "mradermacher/Cyber-Tiel-Neuromancer-27B-A3B-GGUF"
-   ],
-   "why": "names ornith-ai/Ornith-1.5-35B-A3B as its base, but its file is qwen35moe with 26.2B parameters, and Ornith-1.5-35B-A3B is qwen35moe with 36.0B: not a fine-tune of it"
-  },
-  {
-   "model": "Rumiii/Qwen3-14B-Antic",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Qwen3-14B-Antic-i1-GGUF",
-    "mradermacher/Qwen3-14B-Antic-GGUF"
-   ],
-   "why": "its base Qwen/Qwen3-14B is not a trusted release in the catalog"
-  },
-  {
-   "model": "Sentovara/Sentinel-7B-Tools",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Sentinel-7B-Tools-GGUF"
-   ],
-   "why": "its base allenai/Olmo-3-7B-Instruct is not a trusted release in the catalog"
-  },
-  {
-   "model": "MubitLabs/Mubit-Llama-3.1-8B-CTI-Rosetta",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Mubit-Llama-3.1-8B-CTI-Rosetta-GGUF"
-   ],
-   "why": "its base NousResearch/Meta-Llama-3.1-8B-Instruct is not a trusted release in the catalog"
-  },
-  {
-   "model": "mradermacher/SeaTunnel-CLI-Qwen3.5-9B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/SeaTunnel-CLI-Qwen3.5-9B-GGUF"
-   ],
-   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
-  },
-  {
-   "model": "ukisai/Swift-Inkling-2-Mini",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Swift-Inkling-2-Mini-i1-GGUF",
-    "ukisai/Swift-Inkling-2-Mini-GGUF"
-   ],
-   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
-  },
-  {
-   "model": "bingqingzhang/BenthicSage-Qwen3.5-9B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/BenthicSage-Qwen3.5-9B-GGUF"
-   ],
-   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
-  },
-  {
-   "model": "xenix278/Tala-ICD10-gemma-3-4b-pt",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Tala-ICD10-gemma-3-4b-pt-GGUF"
-   ],
-   "why": "its base google/gemma-3-4b-pt is not a trusted release in the catalog"
-  },
-  {
-   "model": "Tom09S/WikiMind-4-5B-E2B-Coder",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/WikiMind-4-5B-E2B-Coder-GGUF"
-   ],
-   "why": "its base unsloth/gemma-4-E2B-it is not a trusted release in the catalog"
-  },
-  {
-   "model": "Feng613/SleepVLM-3B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/SleepVLM-3B-GGUF"
-   ],
-   "why": "its base Qwen/Qwen2.5-VL-3B-Instruct is not a trusted release in the catalog"
-  },
-  {
-   "model": "ManniX-ITA/Cyber-Tiel-Coder-27B-A3B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Cyber-Tiel-Coder-27B-A3B-i1-GGUF",
-    "mradermacher/Cyber-Tiel-Coder-27B-A3B-GGUF"
-   ],
-   "why": "names ornith-ai/Ornith-1.5-35B-A3B as its base, but its file is qwen35moe with 26.2B parameters, and Ornith-1.5-35B-A3B is qwen35moe with 36.0B: not a fine-tune of it"
-  },
-  {
-   "model": "AgenticMonarch/Gemma-4-E2B-Uncensored",
-   "kind": "uncensored",
-   "repos": [
-    "mradermacher/Gemma-4-E2B-Uncensored-i1-GGUF",
-    "mradermacher/Gemma-4-E2B-Uncensored-GGUF"
-   ],
-   "why": "an upload that is not its maker's and names no base it was trained from"
-  },
-  {
-   "model": "yukiworks/gemma-4-12B-it-heretic-NSFW-ja-chat",
-   "kind": "uncensored",
-   "repos": [
-    "mradermacher/gemma-4-12B-it-heretic-NSFW-ja-chat-i1-GGUF",
-    "mradermacher/gemma-4-12B-it-heretic-NSFW-ja-chat-GGUF"
-   ],
-   "why": "an upload that is not its maker's and names no base it was trained from"
-  },
-  {
-   "model": "Yrkelia/Weird-Small-3.2-24B-Abliterated-v1-bf16",
-   "kind": "uncensored",
-   "repos": [
-    "mradermacher/Weird-Small-3.2-24B-Abliterated-v1-bf16-GGUF"
-   ],
-   "why": "an upload that is not its maker's and names no base it was trained from"
-  },
-  {
-   "model": "mradermacher/distil-qwen3.5-4b-tweet-writer",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/distil-qwen3.5-4b-tweet-writer-GGUF"
-   ],
-   "why": "its base distil-labs/distil-qwen3.5-4b-tweet-writer is not a trusted release in the catalog"
-  },
-  {
-   "model": "lucataco/Qwen3-14B-Tweet-Humanizer",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Qwen3-14B-Tweet-Humanizer-GGUF"
-   ],
-   "why": "its base Qwen/Qwen3-14B is not a trusted release in the catalog"
-  },
-  {
-   "model": "qhoenix/shchi-31b",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/shchi-31b-GGUF"
-   ],
-   "why": "its base draven123/sn92-gen-r2-k6 is not a trusted release in the catalog"
-  },
-  {
-   "model": "mradermacher/Vex-35B-A3B-CyberAgent-i1",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/Vex-35B-A3B-CyberAgent-i1-GGUF"
-   ],
-   "why": "its base j4n4/Vex-35B-A3B-CyberAgent is not a trusted release in the catalog"
-  },
-  {
-   "model": "asterbraid/awkweave-7b",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/awkweave-7b-i1-GGUF"
-   ],
-   "why": "its base Qwen/Qwen2.5-Coder-7B-Instruct is not a trusted release in the catalog"
-  },
-  {
-   "model": "airparadox/GigaChat3.1-10B-A1.8B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/GigaChat3.1-10B-A1.8B-i1-GGUF"
-   ],
-   "why": "its base ai-sage/GigaChat3-10B-A1.8B-base is not a trusted release in the catalog"
-  },
-  {
-   "model": "ankilok/EgoChem-VL-9B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/EgoChem-VL-9B-GGUF"
-   ],
-   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
-  },
-  {
-   "model": "Alexislhb/StreamAPD-4B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/StreamAPD-4B-GGUF"
-   ],
-   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
-  },
-  {
-   "model": "Wednesdayse1/granite-4.2-3b-abliterated-v7",
-   "kind": "uncensored",
-   "repos": [
-    "mradermacher/granite-4.2-3b-abliterated-v7-i1-GGUF"
-   ],
-   "why": "an upload that is not its maker's and names no base it was trained from"
-  },
-  {
-   "model": "waynechu/RAVO-VAD-9B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/RAVO-VAD-9B-GGUF"
-   ],
-   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
-  },
-  {
-   "model": "Alexislhb/StreamAPD-8B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/StreamAPD-8B-GGUF"
-   ],
-   "why": "its base Qwen/Qwen3-VL-8B-Instruct is not a trusted release in the catalog"
-  },
-  {
-   "model": "waynechu/RAVO-9B",
-   "kind": "fine-tune",
-   "repos": [
-    "mradermacher/RAVO-9B-GGUF"
-   ],
-   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
   },
   {
    "model": "vllm-sr/d3-mini",
@@ -3173,12 +3138,28 @@
    "why": "its base Jackrong/DeepSeek-V4-Pro-Qwen3.5-4B is not a trusted release in the catalog"
   },
   {
+   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "kind": "fine-tune",
+   "repos": [
+    "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+   ],
+   "why": "its base google/gemma-4-E2B-it is not a trusted release in the catalog"
+  },
+  {
    "model": "soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4",
    "kind": "uncensored",
    "repos": [
     "soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF"
    ],
    "why": "an upload that is not its maker's and names no base it was trained from"
+  },
+  {
+   "model": "AGofficial/Qwen4-9b-Preview",
+   "kind": "fine-tune",
+   "repos": [
+    "AGofficial/Qwen4-9b-Preview"
+   ],
+   "why": "names Qwen/Qwen4-35B-A3B as its base, but its file is qwen4exp with 9.0B parameters, and Qwen4-35B-A3B is qwen4exp with 56.8B: not a fine-tune of it"
   },
   {
    "model": "AtomicChat/Inkling-2-Mini-Uncensored",
@@ -3197,34 +3178,10 @@
    "why": "names Qwen/Qwen4-35B-A3B as its base, but its file is qwen4exp with 39.4B parameters, and Qwen4-35B-A3B is qwen4exp with 56.8B: not a fine-tune of it"
   },
   {
-   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
-   "kind": "fine-tune",
-   "repos": [
-    "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
-   ],
-   "why": "its base google/gemma-4-E2B-it is not a trusted release in the catalog"
-  },
-  {
-   "model": "AGofficial/Qwen4-9b-Preview",
-   "kind": "fine-tune",
-   "repos": [
-    "AGofficial/Qwen4-9b-Preview"
-   ],
-   "why": "names Qwen/Qwen4-35B-A3B as its base, but its file is qwen4exp with 9.0B parameters, and Qwen4-35B-A3B is qwen4exp with 56.8B: not a fine-tune of it"
-  },
-  {
    "model": "sergiogmn/Inkling-2-Mini-Cyber",
    "kind": "fine-tune",
    "repos": [
     "sergiogmn/Inkling-2-Mini-Cyber-GGUF"
-   ],
-   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
-  },
-  {
-   "model": "ukisai/Swift-Inkling-2-GSQ-RCO",
-   "kind": "fine-tune",
-   "repos": [
-    "ukisai/Swift-Inkling-2-GSQ-RCO-GGUF"
    ],
    "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
   },
@@ -3237,6 +3194,22 @@
    "why": "an upload that is not its maker's and names no base it was trained from"
   },
   {
+   "model": "ukisai/Swift-Inkling-2-GSQ-RCO",
+   "kind": "fine-tune",
+   "repos": [
+    "ukisai/Swift-Inkling-2-GSQ-RCO-GGUF"
+   ],
+   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
+  },
+  {
+   "model": "ccore/Inkling-2-Mini-3D-Coder",
+   "kind": "fine-tune",
+   "repos": [
+    "ccore/Inkling-2-Mini-3D-Coder"
+   ],
+   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
+  },
+  {
    "model": "caveman-so/caveling-2-mini",
    "kind": "fine-tune",
    "repos": [
@@ -3246,20 +3219,12 @@
    "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
   },
   {
-   "model": "webbrain-one/WebBrain-LingLoop-8B-A1.3B",
+   "model": "HiggsQi/essay-humanizer",
    "kind": "fine-tune",
    "repos": [
-    "webbrain-one/WebBrain-LingLoop-8B-A1.3B-GGUF"
+    "HiggsQi/essay-humanizer"
    ],
-   "why": "names inclusionAI/Ling-3.0-tiny as its base, but its file is bailingmoe3_loop with 7.9B parameters, and Ling-3.0-tiny is bailingmoe3 with 7.9B: not a fine-tune of it"
-  },
-  {
-   "model": "ccore/Inkling-2-Mini-3D-Coder",
-   "kind": "fine-tune",
-   "repos": [
-    "ccore/Inkling-2-Mini-3D-Coder"
-   ],
-   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
+   "why": "names Qwen/Qwen4-35B-A3B as its base, but its file is qwen35 with 4.3B parameters, and Qwen4-35B-A3B is qwen4exp with 56.8B: not a fine-tune of it"
   },
   {
    "model": "HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive",
@@ -3278,44 +3243,20 @@
    "why": "an upload that is not its maker's and names no base it was trained from"
   },
   {
-   "model": "HiggsQi/essay-humanizer",
+   "model": "ukisai/Swift-Inkling-2-Mini",
    "kind": "fine-tune",
    "repos": [
-    "HiggsQi/essay-humanizer"
-   ],
-   "why": "names Qwen/Qwen4-35B-A3B as its base, but its file is qwen35 with 4.3B parameters, and Qwen4-35B-A3B is qwen4exp with 56.8B: not a fine-tune of it"
-  },
-  {
-   "model": "Abiray/Inkling-2-Mini-Uncensored-Ortho",
-   "kind": "uncensored",
-   "repos": [
-    "Abiray/Inkling-2-Mini-Uncensored-Ortho-GGUF"
+    "ukisai/Swift-Inkling-2-Mini-GGUF"
    ],
    "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
   },
   {
-   "model": "DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking",
+   "model": "heabsy/Qwen4-35B-A3B-Uncensored",
    "kind": "uncensored",
    "repos": [
-    "DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF"
+    "heabsy/Qwen4-35B-A3B-Uncensored-GGUF"
    ],
-   "why": "names Qwen/Qwen3.6-27B as its base, but its file is qwen35 with 39.1B parameters, and Qwen3.6-27B is qwen35 with 27.8B: not a fine-tune of it"
-  },
-  {
-   "model": "Jackrong/Inkling-2-Mini-DSFlash",
-   "kind": "fine-tune",
-   "repos": [
-    "Jackrong/Inkling-2-Mini-DSFlash-GGUF"
-   ],
-   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
-  },
-  {
-   "model": "obitresearch/Obit-Mallard-1.0-27B",
-   "kind": "fine-tune",
-   "repos": [
-    "obitresearch/Obit-Mallard-1.0-27B"
-   ],
-   "why": "names Qwen/Qwen3.8-27B as its base, but its file is mallard with 27.0B parameters, and Qwen3.8-27B is qwen35 with 27.8B: not a fine-tune of it"
+   "why": "the header of Qwen4-35B-A3B-Uncensored-HC-Q4_K_M.gguf does not parse"
   },
   {
    "model": "Blackfrost-Research/Zero-Cool-Mini",
@@ -3326,12 +3267,12 @@
    "why": "its base Blackfrost-AI/Inkling-2-Mini-Derisked is not a trusted release in the catalog"
   },
   {
-   "model": "rnikhilcom/Inkling-2-Mini-tweet-writer",
-   "kind": "fine-tune",
+   "model": "DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking",
+   "kind": "uncensored",
    "repos": [
-    "rnikhilcom/Inkling-2-Mini-tweet-writer-GGUF"
+    "DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF"
    ],
-   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
+   "why": "names Qwen/Qwen3.6-27B as its base, but its file is qwen35 with 39.1B parameters, and Qwen3.6-27B is qwen35 with 27.8B: not a fine-tune of it"
   },
   {
    "model": "junafinity/Ornith-1.5-9B-uncensored",
@@ -3342,14 +3283,6 @@
    "why": "names ornith-ai/Ornith-1.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Ornith-1.5-9B is qwen35 with 9.7B: not a fine-tune of it"
   },
   {
-   "model": "Lord-H4D3ZS/qwen4-neon-abliterated",
-   "kind": "uncensored",
-   "repos": [
-    "Lord-H4D3ZS/qwen4-neon-abliterated"
-   ],
-   "why": "the header of qwen4-neon-abliterated-Q4_K_M.gguf does not parse"
-  },
-  {
    "model": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui",
    "kind": "uncensored",
    "repos": [
@@ -3358,84 +3291,12 @@
    "why": "names Qwen/Qwen3.8-Flash-Next as its base, but its file is qwen4exp with 125.7B parameters, and Qwen3.8-Flash-Next is qwen4exp with 180.0B: not a fine-tune of it"
   },
   {
-   "model": "iBimo-o/Bimo-7B-CyberAgent",
+   "model": "webbrain-one/WebBrain-LingLoop-8B-A1.3B",
    "kind": "fine-tune",
    "repos": [
-    "mradermacher/Bimo-7B-CyberAgent-GGUF"
+    "webbrain-one/WebBrain-LingLoop-8B-A1.3B-GGUF"
    ],
-   "why": "its base Qwen/Qwen2.5-Coder-7B-Instruct is not a trusted release in the catalog"
-  },
-  {
-   "model": "migtissera/Tess-4.5-26B-A3B",
-   "kind": "fine-tune",
-   "repos": [
-    "migtissera/Tess-4.5-26B-A3B-GGUF"
-   ],
-   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
-  },
-  {
-   "model": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2",
-   "kind": "uncensored",
-   "repos": [
-    "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF"
-   ],
-   "why": "names Qwen/Qwen3.8-Flash-Next as its base, but its file is qwen4exp with 101.4B parameters, and Qwen3.8-Flash-Next is qwen4exp with 180.0B: not a fine-tune of it"
-  },
-  {
-   "model": "HauhauCS/Gemma-4-E2B-Uncensored-HauhauCS-Aggressive",
-   "kind": "uncensored",
-   "repos": [
-    "HauhauCS/Gemma-4-E2B-Uncensored-HauhauCS-Aggressive"
-   ],
-   "why": "its base google/gemma-4-e2b-it is not a trusted release in the catalog"
-  },
-  {
-   "model": "orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored",
-   "kind": "uncensored",
-   "repos": [
-    "orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored-GGUF"
-   ],
-   "why": "no file of 2 bits per weight or more from a trusted uploader"
-  },
-  {
-   "model": "orcarouter/GigaChat4-37B-A4B-abliterated",
-   "kind": "uncensored",
-   "repos": [
-    "orcarouter/GigaChat4-37B-A4B-abliterated-GGUF"
-   ],
-   "why": "no file of 2 bits per weight or more from a trusted uploader"
-  },
-  {
-   "model": "ccore/CCORE-Web-Coder-4B",
-   "kind": "fine-tune",
-   "repos": [
-    "ccore/CCORE-Web-Coder-4B"
-   ],
-   "why": "its base Qwen/Qwen3.5-4B-Base is not a trusted release in the catalog"
-  },
-  {
-   "model": "richardyoung/DeepSeek-R1-0528-Qwen3-8B-heretic",
-   "kind": "uncensored",
-   "repos": [
-    "richardyoung/DeepSeek-R1-0528-Qwen3-8B-heretic-GGUF"
-   ],
-   "why": "its base deepseek-ai/DeepSeek-R1-0528-Qwen3-8B is not a trusted release in the catalog"
-  },
-  {
-   "model": "Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled",
-   "kind": "fine-tune",
-   "repos": [
-    "Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled-GGUF"
-   ],
-   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
-  },
-  {
-   "model": "ccore/Qwen3.5-4B-3D-Coder",
-   "kind": "fine-tune",
-   "repos": [
-    "ccore/Qwen3.5-4B-3D-Coder"
-   ],
-   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
+   "why": "names inclusionAI/Ling-3.0-tiny as its base, but its file is bailingmoe3_loop with 7.9B parameters, and Ling-3.0-tiny is bailingmoe3 with 7.9B: not a fine-tune of it"
   },
   {
    "model": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
@@ -3446,20 +3307,28 @@
    "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
   },
   {
-   "model": "sudoingx/Offrail-27B-Uncensored",
+   "model": "Abiray/Inkling-2-Mini-Uncensored-Ortho",
    "kind": "uncensored",
    "repos": [
-    "sudoingx/Offrail-27B-Uncensored"
+    "Abiray/Inkling-2-Mini-Uncensored-Ortho-GGUF"
    ],
-   "why": "no file of 2 bits per weight or more from a trusted uploader"
+   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
   },
   {
-   "model": "Jimesarrice/Qwen4-35B-A3B-Uncensored-AD-Strata-IQ4_XS-HF",
-   "kind": "uncensored",
+   "model": "ccore/Qwen3.5-4B-3D-Coder",
+   "kind": "fine-tune",
    "repos": [
-    "Jimesarrice/Qwen4-35B-A3B-Uncensored-AD-Strata-IQ4_XS-HF"
+    "ccore/Qwen3.5-4B-3D-Coder"
    ],
-   "why": "names Qwen/Qwen4-35B-A3B as its base, but its file is strata-ple with 20.5B parameters, and Qwen4-35B-A3B is qwen4exp with 56.8B: not a fine-tune of it"
+   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
+  },
+  {
+   "model": "obitresearch/Obit-Mallard-1.0-27B",
+   "kind": "fine-tune",
+   "repos": [
+    "obitresearch/Obit-Mallard-1.0-27B"
+   ],
+   "why": "names Qwen/Qwen3.8-27B as its base, but its file is mallard with 27.0B parameters, and Qwen3.8-27B is qwen35 with 27.8B: not a fine-tune of it"
   },
   {
    "model": "zai-org/GLM-5.3",
@@ -3470,34 +3339,42 @@
    "why": "an upload that is not its maker's and names no base it was trained from"
   },
   {
-   "model": "shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB",
-   "kind": "fine-tune",
-   "repos": [
-    "shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB"
-   ],
-   "why": "its base zai-org/GLM-5.3-Flash is not a trusted release in the catalog"
-  },
-  {
-   "model": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS",
+   "model": "Jimesarrice/Qwen4-35B-A3B-Uncensored-AD-Strata-IQ4_XS-HF",
    "kind": "uncensored",
    "repos": [
-    "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF"
+    "Jimesarrice/Qwen4-35B-A3B-Uncensored-AD-Strata-IQ4_XS-HF"
    ],
-   "why": "its base deepseek-ai/DeepSeek-V4.1-Flash-1017 is not a trusted release in the catalog"
+   "why": "names Qwen/Qwen4-35B-A3B as its base, but its file is strata-ple with 20.5B parameters, and Qwen4-35B-A3B is qwen4exp with 56.8B: not a fine-tune of it"
   },
   {
-   "model": "nokeepai/Inkling-2-Mini-Prime",
+   "model": "ccore/Qwen3.5-4B-GLB-3D-Coder",
    "kind": "fine-tune",
    "repos": [
-    "nokeepai/Inkling-2-Mini-Prime-GGUF"
+    "ccore/Qwen3.5-4B-GLB-3D-Coder"
    ],
-   "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
+   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
   },
   {
-   "model": "ultimopl/Caveling-2-Mini-Ora-2.6bpw",
+   "model": "iBimo-o/Bimo-7B-CyberAgent",
    "kind": "fine-tune",
    "repos": [
-    "ultimopl/Caveling-2-Mini-Ora-2.6bpw-GGUF"
+    "mradermacher/Bimo-7B-CyberAgent-GGUF"
+   ],
+   "why": "its base Qwen/Qwen2.5-Coder-7B-Instruct is not a trusted release in the catalog"
+  },
+  {
+   "model": "ccore/CCORE-Web-Coder-4B",
+   "kind": "fine-tune",
+   "repos": [
+    "ccore/CCORE-Web-Coder-4B"
+   ],
+   "why": "its base Qwen/Qwen3.5-4B-Base is not a trusted release in the catalog"
+  },
+  {
+   "model": "migtissera/Tess-4.5-26B-A3B",
+   "kind": "fine-tune",
+   "repos": [
+    "migtissera/Tess-4.5-26B-A3B-GGUF"
    ],
    "why": "its base thinkingmachines/Inkling-2-Mini is not a trusted release in the catalog"
   },
@@ -3510,20 +3387,68 @@
    "why": "its base allenai/OLMo-2-0325-32B is not a trusted release in the catalog"
   },
   {
-   "model": "isichan-ai/Ternary-Bonsai-2.5-27B-Unlock",
-   "kind": "fine-tune",
+   "model": "HauhauCS/Gemma-4-E2B-Uncensored-HauhauCS-Aggressive",
+   "kind": "uncensored",
    "repos": [
-    "isichan-ai/Ternary-Bonsai-2.5-27B-Unlock-GGUF"
+    "HauhauCS/Gemma-4-E2B-Uncensored-HauhauCS-Aggressive"
+   ],
+   "why": "its base google/gemma-4-e2b-it is not a trusted release in the catalog"
+  },
+  {
+   "model": "Lord-H4D3ZS/qwen4-neon-abliterated",
+   "kind": "uncensored",
+   "repos": [
+    "Lord-H4D3ZS/qwen4-neon-abliterated"
+   ],
+   "why": "the header of qwen4-neon-abliterated-Q4_K_M.gguf does not parse"
+  },
+  {
+   "model": "orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored",
+   "kind": "uncensored",
+   "repos": [
+    "orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored-GGUF"
    ],
    "why": "no file of 2 bits per weight or more from a trusted uploader"
   },
   {
-   "model": "heabsy/Qwen4-35B-A3B-Uncensored",
+   "model": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS",
    "kind": "uncensored",
    "repos": [
-    "heabsy/Qwen4-35B-A3B-Uncensored-GGUF"
+    "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF"
    ],
-   "why": "the header of Qwen4-35B-A3B-Uncensored-HC-Q4_K_M.gguf does not parse"
+   "why": "its base deepseek-ai/DeepSeek-V4.1-Flash-1017 is not a trusted release in the catalog"
+  },
+  {
+   "model": "Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled",
+   "kind": "fine-tune",
+   "repos": [
+    "Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled-GGUF"
+   ],
+   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
+  },
+  {
+   "model": "empero-ai/Qwen3.8-4B",
+   "kind": "fine-tune",
+   "repos": [
+    "empero-ai/Qwen3.8-4B-Distill-GGUF"
+   ],
+   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
+  },
+  {
+   "model": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2",
+   "kind": "uncensored",
+   "repos": [
+    "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF"
+   ],
+   "why": "names Qwen/Qwen3.8-Flash-Next as its base, but its file is qwen4exp with 101.4B parameters, and Qwen3.8-Flash-Next is qwen4exp with 180.0B: not a fine-tune of it"
+  },
+  {
+   "model": "black-forest-labs/flung-8b",
+   "kind": "uncensored",
+   "repos": [
+    "therealluro/Luro-FLUNG-8B-Heretic-GGUF"
+   ],
+   "why": "an upload that is not its maker's and names no base it was trained from"
   },
   {
    "model": "UltimateIntent/TSUNDERE-12B",
@@ -3542,20 +3467,28 @@
    "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
   },
   {
-   "model": "turintech/gemma-4-E2B-it-Artemis",
-   "kind": "fine-tune",
-   "repos": [
-    "turintech/gemma-4-E2B-it-Artemis-GGUF"
-   ],
-   "why": "its base google/gemma-4-E2B-it-qat-q4_0-unquantized is not a trusted release in the catalog"
-  },
-  {
    "model": "DuoNeural/Cyber-Ornith-1.5-9B-OBLITERATED",
    "kind": "fine-tune",
    "repos": [
     "mradermacher/Cyber-Ornith-1.5-9B-OBLITERATED-i1-GGUF"
    ],
    "why": "names ornith-ai/Ornith-1.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Ornith-1.5-9B is qwen35 with 9.7B: not a fine-tune of it"
+  },
+  {
+   "model": "shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB",
+   "kind": "fine-tune",
+   "repos": [
+    "shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB"
+   ],
+   "why": "its base zai-org/GLM-5.3-Flash is not a trusted release in the catalog"
+  },
+  {
+   "model": "turintech/gemma-4-E2B-it-Artemis",
+   "kind": "fine-tune",
+   "repos": [
+    "turintech/gemma-4-E2B-it-Artemis-GGUF"
+   ],
+   "why": "its base google/gemma-4-E2B-it-qat-q4_0-unquantized is not a trusted release in the catalog"
   },
   {
    "model": "Maximilian228/Qwen3.8-Flash-Next-NVIDIA-NVFP4-Strata",
@@ -3566,12 +3499,12 @@
    "why": "names Qwen/Qwen3.8-Flash-Next as its base, but its file is strata-ple with 51.2B parameters, and Qwen3.8-Flash-Next is qwen4exp with 180.0B: not a fine-tune of it"
   },
   {
-   "model": "empero-ai/Qwen3.8-4B",
+   "model": "janhq/Jan-v3.5-4B",
    "kind": "fine-tune",
    "repos": [
-    "empero-ai/Qwen3.8-4B-Distill-GGUF"
+    "janhq/Jan-v3.5-4B-gguf"
    ],
-   "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
+   "why": "its base Qwen/Qwen3-4B-Instruct-2507 is not a trusted release in the catalog"
   },
   {
    "model": "Comfy-Org/MiniMax-H3",
@@ -3580,14 +3513,6 @@
     "realrebelai/MiniMax-H3_GGUFs"
    ],
    "why": "its base MiniMaxAI/MiniMax-H3 is not a trusted release in the catalog"
-  },
-  {
-   "model": "janhq/Jan-v3.5-4B",
-   "kind": "fine-tune",
-   "repos": [
-    "janhq/Jan-v3.5-4B-gguf"
-   ],
-   "why": "its base Qwen/Qwen3-4B-Instruct-2507 is not a trusted release in the catalog"
   },
   {
    "model": "webAI-Official/TwIL-LM3",
@@ -3606,20 +3531,20 @@
    "why": "names Qwen/Qwen3.8-Flash-Next as its base, but its file is qwen4exp with 4.9B parameters, and Qwen3.8-Flash-Next is qwen4exp with 180.0B: not a fine-tune of it"
   },
   {
-   "model": "ENOSYS/GigaChat3.1-10B-A1.8B-750-v1",
-   "kind": "fine-tune",
-   "repos": [
-    "ENOSYS/GigaChat3.1-10B-A1.8B-750-v1-GGUF"
-   ],
-   "why": "its base ai-sage/GigaChat3.1-10B-A1.8B-bf16 is not a trusted release in the catalog"
-  },
-  {
    "model": "huihui-ai/Huihui-Qwen3.5-4B-abliterated",
    "kind": "uncensored",
    "repos": [
     "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF"
    ],
    "why": "its base Qwen/Qwen3.5-4B is not a trusted release in the catalog"
+  },
+  {
+   "model": "ENOSYS/GigaChat3.1-10B-A1.8B-750-v1",
+   "kind": "fine-tune",
+   "repos": [
+    "ENOSYS/GigaChat3.1-10B-A1.8B-750-v1-GGUF"
+   ],
+   "why": "its base ai-sage/GigaChat3.1-10B-A1.8B-bf16 is not a trusted release in the catalog"
   },
   {
    "model": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder",
@@ -3747,15 +3672,6 @@
     "mradermacher/SenseNova-MARS-8B-GGUF"
    ],
    "why": "its base Qwen/Qwen3-VL-8B-Instruct is not a trusted release in the catalog"
-  },
-  {
-   "model": "tencent/WeVisCut",
-   "kind": "fine-tune",
-   "repos": [
-    "prithivMLmods/tencent-WeVisCut-GGUF",
-    "webmp3/Sakura-tencent-WeVisCut-GGUF"
-   ],
-   "why": "names Qwen/Qwen3.5-9B as its base, but its file is qwen35 with 9.0B parameters, and Qwen3.5-9B is qwen35 with 9.7B: not a fine-tune of it"
   },
   {
    "model": "vectionlabs/VL-1-Coder",
