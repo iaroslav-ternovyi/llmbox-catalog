@@ -1,0 +1,640 @@
+# Catalog of 2026-12-12: held
+
+Why:
+
+- 439 models came and 21 went (more than 10)
+- Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-JP coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-JP general moved 85.5 -> 70.2
+- gemma-4-E4B-it-bokko-v1 coding moved 49.0 -> 31.4
+- gemma-4-E4B-it-bokko-v1 general moved 60.1 -> 24.8
+- G4-E4B-Musica-v1 coding moved 49.0 -> 31.4
+- G4-E4B-Musica-v1 general moved 60.1 -> 24.8
+- Dark-Frost-35B coding moved 74.4 -> 65.7
+- Dark-Frost-35B general moved 85.5 -> 70.2
+- Kvark-Sparkle-2.0-35B-A3B coding moved 74.4 -> 65.7
+- Kvark-Sparkle-2.0-35B-A3B general moved 85.5 -> 70.2
+- Darwin-35B-ColdWeight coding moved 16.4 -> 50.3
+- Darwin-35B-ColdWeight general moved 5.1 -> 51.8
+- Qwen4-35B-A3B-StyleTune coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-StyleTune general moved 85.5 -> 70.2
+- Gemma-4-E4B-Uncensored-HauhauCS-Aggressive coding moved 46.2 -> 29.1
+- Gemma-4-E4B-Uncensored-HauhauCS-Aggressive general moved 57.4 -> 22.7
+- Qwen4-35B-A3B-Uncensored-v2 coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-Uncensored-v2 general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-Uncensored-v3_3 coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-Uncensored-v3_3 general moved 84.1 -> 67.8
+- LegoReview-35B-A3B general moved 60.1 -> 68.3
+- Lythri-Gala-7B coding moved 49.0 -> 30.3
+- Lythri-Gala-7B general moved 60.1 -> 24.1
+- Mubit-Qwen3-8B-Swarm-Base general moved 60.1 -> 32.7
+- Nanbeige4.3-3B general moved 49.6 -> 65.2
+- Qwen4-35B-A3B-OBLITERATED coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-OBLITERATED general moved 85.5 -> 70.2
+- oathbreaker-qwen4-35b-a3b-abliterated coding moved 72.2 -> 63.2
+- oathbreaker-qwen4-35b-a3b-abliterated general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-Uncensored coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-Uncensored general moved 84.1 -> 67.8
+- Diplodocus-preview general moved 60.1 -> 49.1
+- Qwen4-35B-A3B coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B general moved 78.9 -> 70.2
+- Swiftfly-Qwen4-35B-A3B coding moved 74.4 -> 65.7
+- Swiftfly-Qwen4-35B-A3B general moved 85.5 -> 70.2
+- ScarletKc-3.0-Flash coding moved 74.4 -> 65.7
+- ScarletKc-3.0-Flash general moved 85.5 -> 70.2
+- Spellguard-1.0-8B general moved 60.1 -> 32.7
+- Qwen3-8B-abliterated-hacker general moved 57.4 -> 30.3
+- zia-ai-assistant-e4b coding moved 49.0 -> 31.4
+- zia-ai-assistant-e4b general moved 60.1 -> 24.8
+- Ektome-Qwen4-35B-A3B-PristinelyUncensored coding moved 72.2 -> 63.2
+- Ektome-Qwen4-35B-A3B-PristinelyUncensored general moved 84.1 -> 67.8
+- Smaug-Humanizer coding moved 47.0 -> 33.7
+- Smaug-Humanizer general moved 41.6 -> 27.8
+- Smaug-Qwen4-35B-A3B-Uncensored-Dial coding moved 72.2 -> 63.2
+- Smaug-Qwen4-35B-A3B-Uncensored-Dial general moved 84.1 -> 67.8
+- Smaug-Qwen4-35B-A3B-Uncensored-Directional coding moved 72.2 -> 63.2
+- Smaug-Qwen4-35B-A3B-Uncensored-Directional general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-heretic-uncensored coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-heretic-uncensored general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-LiberShift coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-LiberShift general moved 85.5 -> 70.2
+- nvidia_Nemotron-3-Nano-4B general moved 60.1 -> 35.7
+- Qwen4-35B-A3B-uncensored coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-uncensored general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-Supercharged coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-Supercharged general moved 85.5 -> 70.2
+- OpenThai2.2-Qwen4-35b-a3b-Wisp coding moved 74.4 -> 65.7
+- OpenThai2.2-Qwen4-35b-a3b-Wisp general moved 85.5 -> 70.2
+- Qwen3-8B-Roleplay-CN-v7 general moved 60.1 -> 32.7
+- Qwen4-35B-A3B-Uncensored-Abliterated coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-Uncensored-Abliterated general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-heretic coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-heretic general moved 84.1 -> 67.8
+- flipper-one-assistant-gemma-4-e4b coding moved 49.0 -> 31.4
+- flipper-one-assistant-gemma-4-e4b general moved 60.1 -> 24.8
+- CTRL-15B-A2.5B general moved 60.1 -> 48.2
+- Gemma-4-E4B-PrismSQL coding moved 49.0 -> 31.4
+- Gemma-4-E4B-PrismSQL general moved 60.1 -> 24.8
+- PrismCode-8B general moved 60.1 -> 32.7
+- NVIDIA-Nemotron-3-Nano-Omni-30B-A3B coding moved 59.5 -> 50.0
+- NVIDIA-Nemotron-3-Nano-Omni-30B-A3B general moved 60.5 -> 51.4
+- cellgemma-e4b coding moved 49.0 -> 27.2
+- cellgemma-e4b general moved 42.9 -> 19.5
+- aoi-gemma-4-E4B-it coding moved 49.0 -> 31.4
+- aoi-gemma-4-E4B-it general moved 60.1 -> 24.8
+- OpenThai2.2-Qwen4-35b-a3b coding moved 74.4 -> 65.7
+- OpenThai2.2-Qwen4-35b-a3b general moved 85.5 -> 70.2
+- Qwen4-35B-A3B-Unbound-v1.0 coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-Unbound-v1.0 general moved 85.5 -> 70.2
+- Flux-35B-A3B-CyberAgent coding moved 74.4 -> 65.7
+- Flux-35B-A3B-CyberAgent general moved 85.5 -> 70.2
+- Qwen4-35B-A3B-Pi-Agent coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-Pi-Agent general moved 85.5 -> 70.2
+- humanizer coding moved 47.0 -> 33.7
+- humanizer general moved 41.6 -> 27.8
+- Qwen4-35B-A3B-Uncensored coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-Uncensored general moved 84.1 -> 67.8
+- gemma-4-E4B-it-ultra-uncensored-heretic coding moved 46.2 -> 29.1
+- gemma-4-E4B-it-ultra-uncensored-heretic general moved 57.4 -> 22.7
+- gemma4-e4b-vi-unslop coding moved 49.0 -> 31.4
+- gemma4-e4b-vi-unslop general moved 60.1 -> 24.8
+- Jumping-Omni-Qwen4-35B-A3B-Uncensored coding moved 72.2 -> 63.2
+- Jumping-Omni-Qwen4-35B-A3B-Uncensored general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-RP-Uncensored coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-RP-Uncensored general moved 84.1 -> 67.8
+- Web-Qwen4-35B-A3B-Uncensored coding moved 72.2 -> 63.2
+- Web-Qwen4-35B-A3B-Uncensored general moved 84.1 -> 67.8
+- MileOne-RP-Qwen4-35B-A3B coding moved 74.4 -> 65.7
+- MileOne-RP-Qwen4-35B-A3B general moved 85.5 -> 70.2
+- MiniCPM5-15B-A2.5B-Uncensored general moved 57.4 -> 45.4
+- Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3 coding moved 72.2 -> 63.2
+- Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3 general moved 84.1 -> 67.8
+- Flux-35B-A3B-CyberAgent-i1 coding moved 74.4 -> 65.7
+- Flux-35B-A3B-CyberAgent-i1 general moved 85.5 -> 70.2
+- Srida-v1-Qwen4-35B-TH-Uncensored-i1 coding moved 72.2 -> 63.2
+- Srida-v1-Qwen4-35B-TH-Uncensored-i1 general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-abliterated coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-abliterated general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-Unbound coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-Unbound general moved 85.5 -> 70.2
+- NVIDIA-Nemotron-3.5-Bolt-E4B-4GB coding moved 49.0 -> 31.4
+- NVIDIA-Nemotron-3.5-Bolt-E4B-4GB general moved 60.1 -> 24.8
+- NVIDIA-Nemotron-3.5-Bolt-E4B-BF16 coding moved 49.0 -> 31.4
+- NVIDIA-Nemotron-3.5-Bolt-E4B-BF16 general moved 60.1 -> 24.8
+- Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16 coding moved 59.5 -> 50.0
+- Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16 general moved 60.2 -> 51.4
+- BitCPM-CANN-3B coding moved 31.2 -> 39.5
+- BitCPM-CANN-3B general moved 17.8 -> 35.9
+- BitCPM-CANN-8B coding moved 31.2 -> 39.5
+- BitCPM-CANN-8B general moved 17.8 -> 35.9
+- MathForm-8B general moved 60.1 -> 32.7
+- MiniCPM5-15B-A2.5B-Q3_gud-LCO coding moved 49.0 -> 39.5
+- RollMind-v2-4b coding moved 49.0 -> 31.4
+- RollMind-v2-4b general moved 60.1 -> 24.8
+- Qwen4-35B-A3B-Heretic-v3-KO-Gate coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-Heretic-v3-KO-Gate general moved 84.1 -> 67.8
+- Qwen4-35B-A3B-KO-Gate coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-KO-Gate general moved 85.5 -> 70.2
+- Qwen4-35B-A3B-Rebel coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-Rebel general moved 85.5 -> 70.2
+- Qwen4-35B-A3B-Rebel-Lite coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-Rebel-Lite general moved 85.5 -> 70.2
+- Qwen4-35B-A3B-Rebel-Think coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-Rebel-Think general moved 85.5 -> 70.2
+- Gemma-4-E4B-Luchador coding moved 49.0 -> 31.4
+- Gemma-4-E4B-Luchador general moved 60.1 -> 24.8
+- SenseNova-RoboRSI-9B coding moved 67.1 -> 48.5
+- SenseNova-RoboRSI-9B general moved 72.3 -> 49.1
+- Qwen4-35B-A3B-Cyber coding moved 74.4 -> 65.7
+- Qwen4-35B-A3B-Cyber general moved 85.5 -> 70.2
+- RLVR-8B-0926 general moved 60.1 -> 32.7
+- Tema_Q-X9-Thinking general moved 60.1 -> 68.3
+- deskwork-35b-qw coding moved 74.4 -> 65.7
+- deskwork-35b-qw general moved 85.5 -> 70.2
+- Luro-Nemotron-3.5-Bolt-E4B-Heretic coding moved 46.2 -> 29.1
+- Luro-Nemotron-3.5-Bolt-E4B-Heretic general moved 57.4 -> 22.7
+- Nemotron-3.5-Bolt-E4B-Artemis coding moved 49.0 -> 31.4
+- Nemotron-3.5-Bolt-E4B-Artemis general moved 60.1 -> 24.8
+- gemma-4-E4B-it-Artemis coding moved 49.0 -> 31.4
+- gemma-4-E4B-it-Artemis general moved 60.1 -> 24.8
+- NVIDIA-Nemotron-3-Nano-Omni-30B-A3B-Reasoning coding moved 59.5 -> 50.0
+- NVIDIA-Nemotron-3-Nano-Omni-30B-A3B-Reasoning general moved 60.5 -> 51.4
+- MiniCPM5-15B-A2.5B-Uncensored general moved 57.4 -> 45.4
+- Qwen4-35B-A3B-Heretic coding moved 72.2 -> 63.2
+- Qwen4-35B-A3B-Heretic general moved 84.1 -> 67.8
+- Veloxy-Qwen4-35B-A9B coding moved 74.4 -> 65.7
+- Veloxy-Qwen4-35B-A9B general moved 85.5 -> 70.2
+
+Models: 891 (yesterday 473)
+
+Came:
+
+- PaperAvocado-9B (open, released 2026-12-09)
+- Aurum-4B-Uncensored (derivative, released 2026-11-16)
+- Inkling-2-Mini-Uncensored-Ortho (derivative, released 2026-12-02)
+- Huihui-Qwen4-35B-A3B-Abliterated-JP (derivative, released 2026-12-10)
+- Astrea-R8-Chat-9B (derivative, released 2026-07-20)
+- Qwen4-35B-A3B-AnyuLabsEdition1.0 (derivative, released 2026-12-08)
+- Qwen3.5-122B-RpRMax-v1 (derivative, released 2026-04-28)
+- Qwen3.5-27B-RpRMax-v1 (derivative, released 2026-04-28)
+- Inkling-2-Mini-Uncensored (derivative, released 2026-11-20)
+- MiniCPM5-15B-A2.5B-Uncensored (derivative, released 2026-12-03)
+- Qwen4-35B-A3B-Uncensored-GSQ-RCO (derivative, released 2026-12-08)
+- Nelary-1.0-Magnesium-3B (open, released 2026-12-08)
+- AREX-Turbo (derivative, released 2026-07-23)
+- SwitchXL-Think-OpenThinker3-7B (derivative, released 2026-12-04)
+- base-models-lib (open, released 2026-12-06)
+- olmo-marvin-full-merged (open, released 2026-01-12)
+- DVI-MODEL-8B (derivative, released 2026-12-11)
+- Dvi-Model-7B (derivative, released 2026-12-08)
+- clef (open, released 2026-09-30)
+- clef-flash (open, released 2026-09-30)
+- CogEvol-4B (derivative, released 2026-08-31)
+- hence-mini-4b (derivative, released 2026-12-05)
+- Qwen4-35B-A3B-Korean-FP8 (derivative, released 2026-12-07)
+- Luminescent-Kitchoon-31B (derivative, released 2026-12-09)
+- G3-27B-Animus-V12.0 (derivative, released 2025-10-15)
+- Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-v2.0-50X (derivative, released 2026-11-22)
+- Inkling-2-Mini-26B-The-DECKARD-Heretic-Uncensored-Turbo-Brilliance-V2.0-50X (derivative, released 2026-11-25)
+- Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP (derivative, released 2026-08-07)
+- Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking (open, released 2026-04-29)
+- Qwen4-35B-A3B-Heavy-Deckard-UNCENSORED-Turbo-Brilliance-2.0-200x (derivative, released 2026-12-11)
+- CoMT-4B (derivative, released 2026-12-04)
+- Qwen3.5-27B-sycophancy-edit (derivative, released 2026-12-08)
+- gemma-4-31B-it-sycophancy-edit (derivative, released 2026-12-08)
+- Clover-35B-A3B-Preview (open, released 2026-10-24)
+- Cyber-Ornith-1.5-9B-OBLITERATED (derivative, released 2026-09-25)
+- EEU-Qwen3.5-4B-Opus-Hybrid-Abliterated (derivative, released 2026-12-05)
+- Ta7ki-Tounsi-12B (derivative, released 2026-12-07)
+- EliasAI-7B-v3.1 (derivative, released 2026-12-06)
+- EliasAI-7B-v3.2 (derivative, released 2026-12-08)
+- FoodGuard-4B (open, released 2026-10-13)
+- Kvark-Sparkle-1.5-27B (derivative, released 2026-12-08)
+- Kvark-Sparkle-2.1-35B-A3B (derivative, released 2026-12-07)
+- rnj-1-instruct (open, released 2025-12-04)
+- Darwin-35B-ZTC-ColdWeight (trusted, released 2026-12-09)
+- Goydoslav-4B (derivative, released 2026-12-10)
+- Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2 (open, released 2026-11-30)
+- gemma-4-E2B-pro-40L (open, released 2026-12-08)
+- ScaleEarth (open, released 2026-05-20)
+- Eva-4B (open, released 2026-01-11)
+- Tiamat-24B-Magistral (open, released 2025-12-25)
+- saif-9b-r2 (derivative, released 2026-12-07)
+- ProtScribe-CoT (derivative, released 2026-12-09)
+- ProtScribe-SoT-RL (derivative, released 2026-12-11)
+- Gemma-4-E2B-Uncensored-HauhauCS-Aggressive (derivative, released 2026-04-02)
+- Qwen3.5-4B-Uncensored-HauhauCS-Aggressive (derivative, released 2026-03-03)
+- Prentis-EQ-2-abliterated (derivative, released 2026-12-11)
+- LOrE-MidT-9B (derivative, released 2026-09-18)
+- essay-humanizer (open, released 2026-12-04)
+- Agents-A1-4B (trusted, released 2026-07-13)
+- Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled (derivative, released 2026-03-03)
+- Qwen3.5-4B-Neo (derivative, released 2026-03-22)
+- Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled-v2 (derivative, released 2026-03-16)
+- Qwen3.5-9B-Neo (derivative, released 2026-03-24)
+- Qwen4-35B-A3B-Uncensored-AD-Strata-IQ4_XS-HF (derivative, released 2026-12-05)
+- MiRAI-4B (open, released 2026-10-31)
+- KORMo-Web-4B (derivative, released 2026-11-14)
+- KORMo-Web-9B (derivative, released 2026-11-14)
+- Qwen4-35B-A3B-CHiPS-Abliterated (derivative, released 2026-12-04)
+- Underdog-Saluki-27B-1.0-MTP-Abliterated (derivative, released 2026-10-09)
+- minmax (open, released 2026-08-03)
+- KAT-Coder-V2.5-Dev (open, released 2026-07-23)
+- Inkling-2-Mini-crosscurrent (derivative, released 2026-12-08)
+- Hearthfire-24B (open, released 2025-12-06)
+- BiggaMode-12B (derivative, released 2026-12-09)
+- LuceQwen4-35B-Fast (derivative, released 2026-12-10)
+- Lythri-4B-A2B (derivative, released 2026-10-01)
+- Lythri-Tada-4B (derivative, released 2026-11-02)
+- Qwen3.8_4B_Distilled (open, released 2026-07-30)
+- Infracelestial-7B (open, released 2026-04-13)
+- Merlin-Agent (derivative, released 2026-07-02)
+- Miril-Drone-2B-1 (derivative, released 2026-07-07)
+- MobiusDM-v2-Pro-4B (open, released 2026-12-07)
+- Qwen3.5-4B-SOMPOA-heresy-v2 (derivative, released 2026-03-07)
+- Mubit-Llama-3.1-8B-SecOps-CTI (open, released 2026-11-29)
+- Mubit-Qwen4-35B-A3B-CodeSec-REAP-50pct (open, released 2026-12-05)
+- Kernel-RSI-35B-A3B-Alpha (derivative, released 2026-12-10)
+- LiveDeck-27B-SFT (derivative, released 2026-12-09)
+- Kronumos-Kairos-v2 (derivative, released 2026-09-27)
+- Cyberdonia-24B-v8 (open, released 2026-10-15)
+- NavCoder-3B (derivative, released 2026-12-07)
+- AGLET (open, released 2026-12-09)
+- Gemma-4-20B-A4.20B-it-Uncensored (open, released 2026-12-09)
+- Gemma-4-20B-A4B-it-Uncensored (open, released 2026-12-09)
+- Gemma-4-22B-A4.20B-it (open, released 2026-12-07)
+- Inkling-2-Mini-20B-A3B-Uncensored (open, released 2026-12-08)
+- Inkling-2-Mini-20B-A4.20B-Uncensored (open, released 2026-12-08)
+- hackshield-qwen3-4b (open, released 2026-12-04)
+- NousCoder-14B (derivative, released 2025-12-23)
+- OS-Shepherd-9B (derivative, released 2026-07-30)
+- OmniDimen-e-31B (derivative, released 2026-12-10)
+- OneJev-4B (derivative, released 2026-09-27)
+- OneJev-9B (derivative, released 2026-09-27)
+- HighAgency-26B-A3B (derivative, released 2026-12-06)
+- Video-ORA-9B (derivative, released 2026-08-24)
+- GRM-3.2-Cliff (derivative, released 2026-07-30)
+- Qwen4-35B-A3B-Abliterated-ShortThink-CodeAgent-GSQ-RCO (derivative, released 2026-12-08)
+- grug-35b (derivative, released 2026-07-15)
+- grug-35b-v2 (derivative, released 2026-07-23)
+- grug-9b (derivative, released 2026-07-05)
+- Tane-Heretic-Gemma-4-E2B (derivative, released 2026-12-06)
+- Qwen3-Omni-30B-A3B-Instruct (trusted, released 2025-09-20)
+- Qwen3-VL-4B-Instruct (open, released 2025-10-11)
+- Qwen3.5-4B (trusted, released 2026-02-27)
+- llama-3-8b-instruct-abliterated-Orthogonalized (open, released 2026-12-07)
+- Brisk-Evolution-12B-v0.1 (open, released 2026-03-23)
+- Teutonic-I-Reliquary-RL (open, released 2026-10-23)
+- ringg-router-e2b (derivative, released 2026-09-29)
+- fixit-4b-sft (open, released 2026-12-06)
+- SWE-at-Scale-SFT (derivative, released 2026-12-07)
+- AxonMed-32B-Thinking (open, released 2026-11-16)
+- AxonMed-7B-Flash (derivative, released 2026-11-18)
+- AxonMed-7B-Thinking (derivative, released 2026-11-16)
+- Sakura-14B-Qwen3-v2.0beta1 (derivative, released 2026-12-03)
+- Sentinel-3B (open, released 2026-11-28)
+- Assistant_Pepe_70B (derivative, released 2026-03-23)
+- Assistant_Pepe_8B (open, released 2026-01-14)
+- Llama-3.3-8B-Instruct-128K_Abliterated (derivative, released 2026-01-05)
+- SixanAI-Fast-1-CODE (derivative, released 2026-11-28)
+- ZoomLynx (derivative, released 2026-11-30)
+- SpatialAxiom-9B (derivative, released 2026-08-02)
+- SwahiliQwen3.5-9B (derivative, released 2026-12-05)
+- Uirapuru-U2-Preview (derivative, released 2026-12-08)
+- GameDojo-4B (derivative, released 2026-11-21)
+- Terminal-RSI-27B (open, released 2026-10-21)
+- OmniCoder-9B (derivative, released 2026-03-12)
+- Anubis-70B-v1.2 (derivative, released 2026-01-12)
+- Anubis-Mini-8B-v1 (derivative, released 2026-01-01)
+- Behemoth-128B-v3 (derivative, released 2026-08-18)
+- Behemoth-X-123B-v2.2 (derivative, released 2026-10-07)
+- Rocinante-X-12B-v1 (open, released 2026-01-19)
+- Rocinante-XL-16B-v1 (open, released 2026-04-18)
+- Skyfall-31B-v4.1 (open, released 2025-11-13)
+- Skyfall-31B-v4.2 (open, released 2026-02-13)
+- Spectre-37B-v1 (open, released 2026-11-06)
+- Valkyrie-49B-v2.1 (open, released 2026-01-21)
+- OpenFrogNano-4B (derivative, released 2026-12-03)
+- Pythia-6.9B-Instruct-v1-Merged (open, released 2026-06-12)
+- Muse-Glimmer-30B-Esper4 (derivative, released 2026-08-13)
+- Tess-4.5-26B-A3B-Prime-heretic (derivative, released 2026-12-06)
+- MiMo-V2.6-Distill-Qwen-9B (derivative, released 2026-09-21)
+- Xing4.0-29B-A4B (open, released 2026-09-16)
+- Xing4.0-29B-Intent (open, released 2026-10-15)
+- UnslopSmall-22B-v1-bf16-v1 (open, released 2026-12-07)
+- Qwen3.5-4B-CraigslistBargain-Buyer-SFT (derivative, released 2026-12-05)
+- Qwen3.5-4B-heretic-antislop-es (derivative, released 2026-12-09)
+- cadence-9b (derivative, released 2026-12-06)
+- Sophon-Realtime-4B-Flash (open, released 2026-11-16)
+- Qwen3.8-Flash-Next-Gyro-abliterated-Huihui (derivative, released 2026-10-01)
+- CoPaw-Flash-9B (derivative, released 2026-03-30)
+- GigaChat3.1-10B-A1.8B (trusted, released 2026-03-21)
+- GigaChat3.1-10B-A1.8B-bf16 (trusted, released 2026-03-21)
+- GigaChat4-37B-A4B-base (open, released 2026-11-19)
+- AI21-Jamba2-3B (open, released 2026-01-06)
+- AI21-Jamba2-Mini (open, released 2026-01-06)
+- name-generator (open, released 2026-10-27)
+- Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO (derivative, released 2026-12-09)
+- vega-sonata-2.4 (derivative, released 2026-12-06)
+- NitiGuard-4B (derivative, released 2026-12-08)
+- NitiGuard-9B (derivative, released 2026-12-08)
+- Nanbeige4.3-3B-Abliterated (derivative, released 2026-12-09)
+- DR-Tulu2-4B (derivative, released 2026-11-30)
+- Olmo-3.1-32B-Instruct (open, released 2025-12-10)
+- Olmo-3.1-32B-Think (open, released 2025-12-10)
+- SERA-8B (open, released 2026-01-27)
+- SERA-8B-GA (open, released 2026-01-27)
+- molmoweb2_4B (derivative, released 2026-11-30)
+- molmoweb2_9B (derivative, released 2026-11-30)
+- specter3-large (open, released 2026-12-04)
+- Llama-3.3-8B-Instruct (open, released 2025-12-30)
+- cerno-4b-v1.3 (derivative, released 2026-12-05)
+- LensVLM-9B (derivative, released 2026-09-21)
+- defector-qwen3-4b (open, released 2026-12-05)
+- atom-Qwen3-4B-Thinking-2507-full (open, released 2026-11-16)
+- GotongRoyong-MixtralMoE-7Bx4-v1.0 (open, released 2024-01-13)
+- BTL-4 (open, released 2026-08-05)
+- Tralalabs_Qwen3-2507-4B-Instruct-Haiku-4.5-Merged (open, released 2026-05-08)
+- NorthCUA-Mini (open, released 2026-11-01)
+- basqui-4b-v1 (open, released 2026-12-08)
+- flung-8b (open, released 2026-12-04)
+- flux-3-image-klein-pup (derivative, released 2026-10-14)
+- auditguard-adapt-4b (derivative, released 2026-12-09)
+- Srida-v1-Qwen4-35B-TH-Uncensored (derivative, released 2026-12-07)
+- Srida-v2-Qwen4-35B-TH-Uncensored (derivative, released 2026-12-09)
+- ThinkingCap-Qwen4-35B-A3B (derivative, released 2026-12-09)
+- bu-30b-a3b-preview (open, released 2025-12-11)
+- xiaomi-lens-0-qwen3.5-boxes (derivative, released 2026-12-10)
+- caveling-2-mini (derivative, released 2026-11-29)
+- Inkling-2-Mini-3D-Coder (derivative, released 2026-11-29)
+- Qwen3.5-4B-3D-Coder (derivative, released 2026-10-25)
+- Qwen3.5-4B-GLB-3D-Coder (derivative, released 2026-11-01)
+- GLM-4.7-Flash-REAP-23B-A3B (open, released 2026-01-23)
+- GLM-4.7-REAP-218B-A32B (open, released 2026-01-10)
+- reference-segmentation-qwen3-4b (open, released 2026-12-05)
+- NOVA-Tendo-5.5 (derivative, released 2026-12-07)
+- computer-10 (open, released 2026-09-22)
+- gemma-4-12b-heretic-abliterated (derivative, released 2026-06-05)
+- Muse-Glimmer-30B-heretic (derivative, released 2026-08-10)
+- ice-AI (open, released 2026-08-25)
+- maple-preview (open, released 2026-08-04)
+- Ornith-1.0-35B (trusted, released 2026-06-21)
+- Ornith-1.0-9B (trusted, released 2026-06-21)
+- NVIDIA-Nemotron-3.5-Bolt-E2B-Abliterated (open, released 2026-12-10)
+- zet-1-granite-v4 (derivative, released 2026-12-09)
+- Gemma-4-31B-Persona-Voice (derivative, released 2026-12-10)
+- Qwen3.8-4B (derivative, released 2026-08-15)
+- aura-fleet-gguf-part2 (derivative, released 2026-10-28)
+- Valrico-2B-v1 (derivative, released 2026-12-05)
+- Deixis-4B (open, released 2026-12-07)
+- Deixis-4B-Games (open, released 2026-12-07)
+- flipper-one-assistant-gemma-4-26b-a4b (derivative, released 2026-12-08)
+- flipper-one-assistant-gemma-4-e2b (derivative, released 2026-12-06)
+- flipper-one-assistant-gpt-oss-120b (open, released 2026-12-09)
+- flipper-one-assistant-inkling-2-mini (derivative, released 2026-12-08)
+- CTRL-26B-A3B (derivative, released 2026-12-04)
+- CTRL-26B-A3B-All (derivative, released 2026-12-05)
+- fajri-ai-4b (open, released 2026-12-04)
+- GLiDE-9B (open, released 2026-11-01)
+- Qwen2-7B-Multilingual-Impish-RP (derivative, released 2026-12-08)
+- PrismEmbed-4B-v2 (open, released 2026-12-06)
+- PrismEmbed-8B-v2 (open, released 2026-12-06)
+- PrismParse-35B-A3B (open, released 2026-12-06)
+- PrismVerify-8B-v2 (open, released 2026-12-06)
+- Cadent-31B-Joi (derivative, released 2026-12-07)
+- gatita-z1 (open, released 2026-12-09)
+- Qwen3-Next-80B-A3B-Instruct (open, released 2026-01-16)
+- gemma-4-E2B (trusted, released 2026-03-02)
+- gemma-4-E2B-it (trusted, released 2026-03-02)
+- gemma-4-E2B-it-qat-mobile-transformers (trusted, released 2026-06-02)
+- gemma-4-E4B (trusted, released 2026-03-02)
+- gemma-4-E4B-it (trusted, released 2026-03-02)
+- gemma-4-E4B-it-qat-mobile-transformers (trusted, released 2026-06-02)
+- medgemma-1.5-4b-it (trusted, released 2026-01-07)
+- medgemma-2-E4B-it (trusted, released 2026-12-01)
+- translategemma-4b-it (trusted, released 2026-01-12)
+- Qwen4-35B-A3B-TableFree (derivative, released 2026-12-08)
+- novel-humanize-4b (open, released 2026-10-26)
+- RoMA-27B (derivative, released 2026-12-03)
+- medgemma-1.5-4b-abliterated (derivative, released 2026-12-09)
+- LeanQwen-35B-A3B (derivative, released 2026-12-09)
+- ZSH-1.2-14B (open, released 2026-12-07)
+- Huihui-Qwen3.5-4B-abliterated (derivative, released 2026-03-07)
+- Huihui-Qwen3.5-9B-abliterated (derivative, released 2026-03-09)
+- Huihui-Qwen4-35B-A3B-abliterated (derivative, released 2026-12-09)
+- granite-switch-4.1-3b-preview (open, released 2026-05-01)
+- granite-vision-4.1-4b (trusted, released 2026-04-16)
+- granite-vision-5.0-4b (trusted, released 2026-10-14)
+- LBS-27B (trusted, released 2026-10-26)
+- UI-Venus-2-9B (derivative, released 2026-08-26)
+- ZoomGain-4B (trusted, released 2026-11-10)
+- ZwZ2-4B (derivative, released 2026-10-15)
+- Intern-Decision-4B (derivative, released 2026-09-26)
+- ProCAD-spec-manager (derivative, released 2026-12-09)
+- Vex-35B-A3B-CyberAgent (open, released 2026-12-01)
+- Jan-code-4b (open, released 2026-03-02)
+- Jan-v3-4B-base-instruct (open, released 2026-01-19)
+- Jan-v3.5-4B (open, released 2026-03-20)
+- VLoop-7B (open, released 2026-12-07)
+- VLoop-8B (open, released 2026-12-07)
+- Rein-NPC-4B (derivative, released 2026-11-08)
+- GLM-4.7-Flash-heretic (derivative, released 2026-01-20)
+- Ornith-1.5-9B-uncensored (derivative, released 2026-08-19)
+- Turkish-Llama-8b-Doktor (open, released 2026-11-29)
+- ThinkingNuke-gemma-4-26B-A4B (derivative, released 2026-11-15)
+- Zero-Cool-Mini (derivative, released 2026-12-04)
+- Talos-o1-32B (open, released 2026-12-10)
+- HealthGPT-Pro-27B (derivative, released 2026-07-30)
+- llm-jp-4-8b-instruct (open, released 2026-03-30)
+- llm-jp-4-vl-9b (open, released 2026-08-15)
+- LinuxTerminalAssistant (open, released 2026-12-10)
+- Manina-4B-HD-1.1 (derivative, released 2026-12-09)
+- manteclaw-32b (open, released 2026-12-09)
+- S5-nano (open, released 2026-11-02)
+- Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored (derivative, released 2026-12-09)
+- Jumping-Coder-Agent-Qwen3.5-9B-Uncensored (derivative, released 2026-12-08)
+- Jumping-Omni-Gemma-4-26B-A4B-Uncensored (derivative, released 2026-12-09)
+- Jumping-Omni-Qwen3.5-9B-Uncensored (derivative, released 2026-12-06)
+- Jumping-Omni-Qwen3.8-27B-Uncensored (derivative, released 2026-12-09)
+- Nanbeige4.3-3B-RP-Uncensored (derivative, released 2026-12-10)
+- Nanbeige4.3-3B-Uncensored (derivative, released 2026-12-10)
+- Omni-Agent-Qwen3.5-9B-Uncensored (derivative, released 2026-12-06)
+- Prompt-Omni-Qwen3.5-9B-Uncensored (derivative, released 2026-12-05)
+- Prompt-Omni-Qwen4-35B-A3B-Uncensored (derivative, released 2026-12-05)
+- Web-Qwen3.5-9B-Uncensored (derivative, released 2026-12-05)
+- ArchyCore-Msirda-4B-OneJev (derivative, released 2026-12-06)
+- ArchyCore-Msirda-4B-ZwZ (derivative, released 2026-12-07)
+- Gleam-30B-Heretic-v2-pruned (derivative, released 2026-12-08)
+- Llama-2-7b-hf (open, released 2023-07-13)
+- Muse-Glimmer-30B (trusted, released 2026-08-09)
+- AesCode-32B (open, released 2026-09-29)
+- AesCode-8B (open, released 2026-09-29)
+- Fara1.5-4B (derivative, released 2026-07-17)
+- Fara1.5-9B (derivative, released 2026-05-12)
+- FrogNano-4B-2609 (open, released 2026-09-17)
+- Mage-VL (open, released 2026-07-25)
+- Mage-VL-Cowork (open, released 2026-10-30)
+- Sico-GUI-4B (derivative, released 2026-12-04)
+- Sico-GUI-9B (derivative, released 2026-12-04)
+- UserRepGen-4B (derivative, released 2026-10-14)
+- Macaron-V1-Tall (open, released 2026-07-22)
+- Qwen4-35B-A3B-Humanlike-Chat (derivative, released 2026-12-08)
+- Qwen3-14B-humanizer-v22 (derivative, released 2026-12-05)
+- Qwen4-35B-A3B-Siablierated (derivative, released 2026-12-04)
+- Tal1.2-Coder-3B (open, released 2026-12-10)
+- AQLight (derivative, released 2026-12-10)
+- Attestor-6.3 (open, released 2026-12-10)
+- Inkling-2-Mini-pi-adapted-abliterated (derivative, released 2026-12-06)
+- Inkling-2-Mini-pi-adapted-abliterated-i1 (derivative, released 2026-12-08)
+- IteraCoder-4B-Adaptive (derivative, released 2026-12-10)
+- Ministral-3-8B-Glimmer-CI (open, released 2026-12-10)
+- NLE-1.0 (derivative, released 2026-12-10)
+- NLE-1.0-i1 (derivative, released 2026-12-10)
+- Polite (derivative, released 2026-12-10)
+- Qwen3.5-4B-Quick-Thinking (derivative, released 2026-12-08)
+- Qwen4-35B-A3B-Uncensored-Heretic-v2 (derivative, released 2026-12-07)
+- Qwen4-35B-A3B-Uncensored-Heretic-v2-i1 (derivative, released 2026-12-11)
+- Wade-E4B (derivative, released 2026-12-11)
+- ailang-gemma-4-12b (derivative, released 2026-12-10)
+- gpt-oss-20b-medical-hindi-english-v1 (open, released 2026-12-07)
+- ngo-nepali-dococr-4b (derivative, released 2026-12-09)
+- ngo-nepali-llm-4b (derivative, released 2026-12-09)
+- stet-9b (derivative, released 2026-12-10)
+- stet-9b-i1 (derivative, released 2026-12-10)
+- RuBio-4B (derivative, released 2026-10-31)
+- Gemma-4-31B-JP-VanillaChan-v3 (derivative, released 2026-12-09)
+- hemma-gemma-4-12b-v0.7 (derivative, released 2026-12-08)
+- hemma-inkling-2-mini-v0.5 (derivative, released 2026-12-07)
+- nerbot-sentinel-lite (derivative, released 2026-12-05)
+- Qwen3.6-27B-DSV4Pro-GLM52-SFT-GPT55-RL-Coding (derivative, released 2026-07-08)
+- Qwen3.6-27B-Uncensored-Heretic-DSV4Pro-GLM52-SFT-GPT55-RL-Coding-VL-MTP (derivative, released 2026-08-03)
+- Step-3.7-Flash-180B-LynnStyle-GLM52-SFT-GPT55-RL (trusted, released 2026-07-07)
+- Attune-Au1 (derivative, released 2026-12-09)
+- Inkling-2-Mini-Unbound (derivative, released 2026-11-21)
+- Qwen3-235B-A22B-abliterated (open, released 2026-02-18)
+- Halos-Safety-Reasoner (derivative, released 2026-11-23)
+- NVIDIA-Nemotron-3.5-Bolt-E2B-2GB (derivative, released 2026-11-18)
+- NVIDIA-Nemotron-3.5-Bolt-E2B-BF16 (derivative, released 2026-11-18)
+- NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 (open, released 2026-10-12)
+- Qwen3.5-4B-Qwen3.8-27B-Draft (derivative, released 2026-11-11)
+- OCC-4B (derivative, released 2026-11-16)
+- AgentCPM-Explore (trusted, released 2026-01-11)
+- MiniCPM-o-4_5 (trusted, released 2026-02-03)
+- Qwen3.5-4B-CalibForge500-E5-20261125 (derivative, released 2026-11-25)
+- openjev (open, released 2026-09-20)
+- Oc-e-Non-v1 (open, released 2026-11-06)
+- kinyamath-qwen3-4b (open, released 2026-12-04)
+- rivet-1 (open, released 2026-12-09)
+- Laguna-M.1 (open, released 2026-06-15)
+- Laguna-S-2.1 (trusted, released 2026-07-13)
+- Laguna-XS-2.1 (trusted, released 2026-06-20)
+- Laguna-XS.2 (open, released 2026-04-23)
+- Noctorne-12B (derivative, released 2026-12-09)
+- DexAI-3.6 (open, released 2026-12-08)
+- Qwen3-VL-4B-Thinking-RLVB (open, released 2026-11-23)
+- Qwen3-VL-8B-Thinking-RLVB (open, released 2026-11-23)
+- Qwen3.5-4B-RLVB (derivative, released 2026-12-10)
+- Qwen3.8-27B-RLVB (derivative, released 2026-12-10)
+- Qwen4-35B-A3B-Claude-Opus-Reasoning-Distilled (derivative, released 2026-12-06)
+- Super-Vision-Ministral3-8B (open, released 2026-12-04)
+- Super-Vision-Qwen3.5-9B (derivative, released 2026-12-04)
+- VIOS-Qwen2.5-VL-7B (open, released 2026-12-07)
+- ai-lang-v2.4.0-qwen3.5-4b (derivative, released 2026-12-09)
+- SenseNova-Loop-9B-Preview (open, released 2026-10-28)
+- SenseNova-MARS-32B (open, released 2026-01-29)
+- SenseNova-MARS-8B (open, released 2025-12-26)
+- SenseNova-SI-1.3-Qwen3-VL-8B (open, released 2026-04-10)
+- SenseNova-U1.5-8B-MoT (trusted, released 2026-08-19)
+- Inkling-2-Mini-Cyber (derivative, released 2026-11-26)
+- CaIR_Codeforces_Qwen2.5-Coder-7B-Instruct (derivative, released 2026-12-08)
+- CaIR_Math_Qwen3-8B (derivative, released 2026-12-08)
+- CaIR_SuperGPQA_Llama-3-8B-Instruct (open, released 2026-12-08)
+- EKA-1 (open, released 2026-11-30)
+- Magistry-24B-v1.1 (open, released 2026-03-21)
+- Bielik-11B-v3.0-Instruct (open, released 2025-11-07)
+- Bielik-11B-v3.2-Instruct (open, released 2026-11-07)
+- Step-3.5-Flash (trusted, released 2026-02-01)
+- Step-3.7-Flash (trusted, released 2026-05-23)
+- Step3-VL-10B (open, released 2026-01-13)
+- Step3-VL-10B-Base (trusted, released 2026-01-13)
+- gemma-4-E2B-it-manual-abliterated (derivative, released 2026-12-05)
+- mai_replier-9b-rp (derivative, released 2026-12-09)
+- ContextPilot-14B (derivative, released 2026-08-27)
+- Hy-MT2-7B (trusted, released 2026-05-11)
+- Hy4-flash (trusted, released 2026-11-17)
+- UI-Mate-9B (derivative, released 2026-08-14)
+- WePocketModel1.0-4B (trusted, released 2026-11-17)
+- deskwork-26b-in (derivative, released 2026-12-03)
+- Inkling-2-Mini (trusted, released 2026-11-17)
+- Inkling-Small (open, released 2026-07-27)
+- TML-d24-varloop-research (trusted, released 2026-11-18)
+- Falcon-H1R-7B (open, released 2025-10-29)
+- textcraft-qwen3.5-4b (derivative, released 2026-12-06)
+- HybridAgent-14B-Agentic (derivative, released 2026-10-09)
+- Tev1-4B-experimental (derivative, released 2026-09-23)
+- Snowdon1.1-Small (derivative, released 2026-07-31)
+- Artemis-Decision-9B (derivative, released 2026-11-16)
+- gemma-4-E2B-it-Artemis (derivative, released 2026-10-12)
+- Swift-Inkling-2-GSQ-RCO (derivative, released 2026-11-30)
+- Swift-Inkling-2-Mini (derivative, released 2026-11-27)
+- Swift-Qwen4-35B-A3B (derivative, released 2026-12-07)
+- Qwen3.5-35B-A3B-Experiments (derivative, released 2026-02-27)
+- EuroLLM-22B-Instruct-2512 (open, released 2025-12-05)
+- Maestro-2-9B-Preview (open, released 2026-07-22)
+- Maestro1-9B (trusted, released 2026-06-07)
+- Salience-1-9B (trusted, released 2026-06-10)
+- VL-1-Coder (derivative, released 2026-02-24)
+- d3-flash (derivative, released 2026-10-10)
+- d3-mini (derivative, released 2026-10-10)
+- cloudmini-3.0-base (derivative, released 2026-12-10)
+- gpt-oss-120b-abliterated (open, released 2026-04-21)
+- TwIL-LM3 (open, released 2026-08-03)
+- WebBrain-LingLoop-8B-A1.3B (open, released 2026-11-30)
+- Nanbeige4.3-3B-CuteHuman (derivative, released 2026-12-11)
+- Nanbeige4.3-3B-HTML (derivative, released 2026-12-10)
+- FinchAI-Rune4-Thinking (derivative, released 2026-12-06)
+- raiw-text-rewriter-9b (derivative, released 2026-12-10)
+- DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic (derivative, released 2026-11-02)
+- zen-4b (open, released 2026-10-27)
+- AutoGLM-Phone-9B (trusted, released 2025-12-08)
+- GLM-4.6V-Flash (trusted, released 2025-12-07)
+- GLM-5.3-Flash (open, released 2026-08-25)
+- zeta-2 (open, released 2026-03-23)
+- Dhir-5B-A1.7B-think (open, released 2026-12-11)
+- toolguard-4b (open, released 2026-12-04)
+- MS3.2-PaintedFantasy-v4-24B (open, released 2026-02-06)
+- ZGCM-1.5-27B (open, released 2026-12-03)
+- Micius-Flash (open, released 2026-11-22)
+- dwight-4b (open, released 2026-10-13)
+- ADM-Decoder-4B (open, released 2026-12-07)
+- granite-4.1-3b-weight-edited (derivative, released 2026-12-09)
+
+Went:
+
+- MiniMax-H3
+- Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP
+- Qwen4-35B-A3B-CHiPS-Abliterated
+- Underdog-Saluki-27B-1.0-MTP-Abliterated
+- Qwen4-35B-A3B-Uncensored-Heretic-v2
+- Ternary-Bonsai-2.5-27B-Cyber
+- Qwen4-35B-A3B-UD-Q4_K_XL-abliterated
+- LFM2-24B-A2B
+- Muse-Glimmer-30B
+- Aurelius-9B
+- Flux-35B-A3B-CyberAgent
+- Lynx-E4B-CyberAgent
+- Lynx-E4B-CyberAgent-i1
+- QuanLLM-4-Zinc
+- SatellaCortex-35B-A3B-v0.1
+- SatellaCortex-35B-A3B-v0.1-i1
+- Srida-v1-Qwen4-35B-TH-Uncensored
+- Styx-12B-CyberAgent
+- Styx-12B-CyberAgent-i1
+- Hy-SimulMT-30B-A3B
+- Hy-SimulMT-30B-A3B-Interleave
+
+Backtest:
+
+- coding: {'n': 330, 'coverage': 0.985, 'tau': 0.762, 'passed': True, 'center': (1.097354128301946, -0.012209745083155579)}
+- general: {'n': 1790, 'coverage': 0.894, 'tau': 0.84, 'passed': True, 'center': (1.1094941731696557, -0.30239192964107914)}
