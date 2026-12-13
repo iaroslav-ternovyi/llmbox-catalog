@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T17:45:25Z",
+ "built": "2026-12-13T19:45:28Z",
  "models": [
   {
    "model": "prism-ml/Bonsai-27B-unpacked",
@@ -475,20 +475,20 @@
    "why": "Krea-2-Turbo-Q4_K_M.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
   },
   {
-   "model": "SyzygyResearch/Mach-2-Additive-Medium",
-   "kind": "fine-tune",
-   "repos": [
-    "SyzygyResearch/Mach-2-Additive-Medium-GGUF"
-   ],
-   "why": "no file of it has 2 bits per weight or more"
-  },
-  {
    "model": "DeepBeepMeep/MiniMax-H3",
    "kind": "release",
    "repos": [
     "DeepBeepMeep/MiniMax-H3"
    ],
    "why": "Qwen3-VL-32B-Instruct/qwen3vl-32B-MiniMax-H3-Q4_K_M.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
+  },
+  {
+   "model": "SyzygyResearch/Mach-2-Additive-Medium",
+   "kind": "fine-tune",
+   "repos": [
+    "SyzygyResearch/Mach-2-Additive-Medium-GGUF"
+   ],
+   "why": "no file of it has 2 bits per weight or more"
   },
   {
    "model": "Maximilian228/Qwen3.8-Flash-Next-NVIDIA-NVFP4-Strata",
@@ -551,22 +551,6 @@
    "kind": "release",
    "repos": [
     "cortex-ai-nova/NOVA-Spark-5.2-Q4_K_M-GGUF"
-   ],
-   "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
-  },
-  {
-   "model": "nerkyor/Qwen3.5-122B-A10B-44GB-GPT5.6Sol-SFT-LynnStyle",
-   "kind": "fine-tune",
-   "repos": [
-    "nerkyor/Qwen3.5-122B-A10B-44GB-GPT5.6Sol-SFT-LynnStyle-GGUF"
-   ],
-   "why": "no file of it has 2 bits per weight or more"
-  },
-  {
-   "model": "nerkyor/Qwen3.6-35B-A3B-DSV4Pro-SFT-GPT56Sol-RL-Agent",
-   "kind": "fine-tune",
-   "repos": [
-    "nerkyor/Qwen3.6-35B-A3B-DSV4Pro-SFT-GPT56Sol-RL-Agent-GGUF"
    ],
    "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
   },
