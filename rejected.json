@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T19:45:28Z",
+ "built": "2026-12-16T01:04:15Z",
  "models": [
   {
    "model": "prism-ml/Bonsai-27B-unpacked",
@@ -59,12 +59,19 @@
    "why": "no file of it has 2 bits per weight or more"
   },
   {
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "kind": "release",
+   "repos": [
+    "capyctl/DeepSeek-V4.1-Flash-1214-GGUF"
+   ],
+   "why": "its GGUF files hold 196.6B weights of the release's 763B: a draft head or a part of the model, not the model"
+  },
+  {
    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
    "kind": "release",
    "repos": [
     "Lucebox/DeepSeek-V4.1-Flash-DSpark-GGUF",
-    "pokey2025/DeepSeek-V4.1-Flash-ik-llama-GGUF",
-    "JigSawPT/DeepSeek-V4.1-Flash-DSpark-GGUF"
+    "pokey2025/DeepSeek-V4.1-Flash-ik-llama-GGUF"
    ],
    "why": "its GGUF files hold 14.2B weights of the release's 763B: a draft head or a part of the model, not the model"
   },
@@ -168,6 +175,14 @@
    "why": "patch-unsloth/patch-unsloth-Q3/Huihui-Mistral-Large-4-1T-A52B-abliterated-GGUF-patch-Q3.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
   },
   {
+   "model": "moonshotai/Kimi-K2.6",
+   "kind": "release",
+   "repos": [
+    "freakyskittle/Kimi-K2.6-DFlash-baseinit"
+   ],
+   "why": "its GGUF files hold 3.5B weights of the release's 1027B: a draft head or a part of the model, not the model"
+  },
+  {
    "model": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
    "kind": "release",
    "repos": [
@@ -227,6 +242,14 @@
    "why": "its GGUF files hold 7.7B weights of the release's 952B: a draft head or a part of the model, not the model"
   },
   {
+   "model": "google/gemma-4-31B-it-qat-w4a16-ct",
+   "kind": "release",
+   "repos": [
+    "TachyHealthResearch/gemma-4-31B-it-qat-w4a16-ct-gguf"
+   ],
+   "why": "google/gemma-4-31B-it in another form, which the catalog lists: its files have that model's shape and its name carries that model's name"
+  },
+  {
    "model": "ibm-granite/granite-4.1-8b-llmon-preview",
    "kind": "release",
    "repos": [
@@ -239,8 +262,8 @@
    "model": "ibm-granite/granite-4.1-3b-llmon-preview",
    "kind": "release",
    "repos": [
-    "liodon-ai/granite-4.1-3b-llmon-preview-imatrix-GGUF",
-    "liodon-ai/granite-4.1-3b-llmon-preview-GGUF"
+    "liodon-ai/granite-4.1-3b-llmon-preview-GGUF",
+    "liodon-ai/granite-4.1-3b-llmon-preview-imatrix-GGUF"
    ],
    "why": "ibm-granite/granite-4.1-3b in another form, which the catalog lists: its files have that model's shape and its name carries that model's name"
   },
@@ -336,6 +359,15 @@
    "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
   },
   {
+   "model": "juiceb0xc0de/bella-v1-e4b",
+   "kind": "release",
+   "repos": [
+    "mradermacher/bella-v1-e4b-i1-GGUF",
+    "mradermacher/bella-v1-e4b-GGUF"
+   ],
+   "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
+  },
+  {
    "model": "Sorihon/Ordinary-Night-26B-A4B",
    "kind": "release",
    "repos": [
@@ -345,20 +377,10 @@
    "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
   },
   {
-   "model": "Nitral-AI/Gemma-4-20B-A4B-it-Uncensored",
-   "kind": "uncensored",
+   "model": "sambal/WellLogLLM-27B",
+   "kind": "release",
    "repos": [
-    "mradermacher/Gemma-4-20B-A4B-it-Uncensored-i1-GGUF",
-    "mradermacher/Gemma-4-20B-A4B-it-Uncensored-GGUF"
-   ],
-   "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
-  },
-  {
-   "model": "Nitral-AI/Gemma-4-20B-A4.20B-it-Uncensored",
-   "kind": "uncensored",
-   "repos": [
-    "mradermacher/Gemma-4-20B-A4.20B-it-Uncensored-i1-GGUF",
-    "mradermacher/Gemma-4-20B-A4.20B-it-Uncensored-GGUF"
+    "mradermacher/WellLogLLM-27B-GGUF"
    ],
    "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
   },
@@ -379,10 +401,10 @@
    "why": "no file of it has 2 bits per weight or more"
   },
   {
-   "model": "soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4",
-   "kind": "uncensored",
+   "model": "femtoAI/femto-mini-1.0_26B_GGUF",
+   "kind": "fine-tune",
    "repos": [
-    "soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF"
+    "femtoAI/femto-mini-1.0_26B_GGUF"
    ],
    "why": "no file of it has 2 bits per weight or more"
   },
@@ -395,22 +417,6 @@
    "why": "no file of it has 2 bits per weight or more"
   },
   {
-   "model": "zai-org/GLM-5.3",
-   "kind": "uncensored",
-   "repos": [
-    "huihui-ai/Huihui-GLM-5.3-abliterated-GGUF"
-   ],
-   "why": "patch-unsloth-Q2/Huihui-GLM-5.3-abliterated-GGUF-patch-Q2-1.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
-  },
-  {
-   "model": "orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored",
-   "kind": "uncensored",
-   "repos": [
-    "orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored-GGUF"
-   ],
-   "why": "no file of it has 2 bits per weight or more"
-  },
-  {
    "model": "Belluxx/base-models-lib",
    "kind": "fine-tune",
    "repos": [
@@ -419,28 +425,12 @@
    "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
   },
   {
-   "model": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS",
+   "model": "zai-org/GLM-5.3",
    "kind": "uncensored",
    "repos": [
-    "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF"
+    "huihui-ai/Huihui-GLM-5.3-abliterated-GGUF"
    ],
-   "why": "DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
-  },
-  {
-   "model": "Aitherium/AitherZeal-35B-v2-PTQ1_0-MoTE",
-   "kind": "fine-tune",
-   "repos": [
-    "Aitherium/AitherZeal-35B-v2-PTQ1_0-MoTE"
-   ],
-   "why": "no file of it has 2 bits per weight or more"
-  },
-  {
-   "model": "femtoAI/femto-mini-1.0_26B_GGUF",
-   "kind": "fine-tune",
-   "repos": [
-    "femtoAI/femto-mini-1.0_26B_GGUF"
-   ],
-   "why": "no file of it has 2 bits per weight or more"
+   "why": "patch-unsloth-Q2/Huihui-GLM-5.3-abliterated-GGUF-patch-Q2-1.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
   },
   {
    "model": "BeriaLabs/qwen4-35b-gollum",
@@ -451,20 +441,20 @@
    "why": "the header of qwen4-35b-gollum-PLE-UD-Q4_K_M.gguf cannot be read or parsed"
   },
   {
-   "model": "diablomike20/ChatGPT-Astra-6",
-   "kind": "release",
+   "model": "orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored",
+   "kind": "uncensored",
    "repos": [
-    "diablomike20/ChatGPT-Astra-6"
+    "orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored-GGUF"
    ],
    "why": "no file of it has 2 bits per weight or more"
   },
   {
-   "model": "Tongyi-MAI/Z-Image-Turbo",
+   "model": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS",
    "kind": "uncensored",
    "repos": [
-    "BennyDaBall/Qwen3-4b-Z-Image-Turbo-AbliteratedV1"
+    "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF"
    ],
-   "why": "Tongyi-MAI/Z-Image-Turbo is a text-to-image model: a language model's file of it is a part of it, such as its text encoder, not a model to talk to"
+   "why": "DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
   },
   {
    "model": "Kutches/Kr3a",
@@ -475,12 +465,28 @@
    "why": "Krea-2-Turbo-Q4_K_M.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
   },
   {
-   "model": "DeepBeepMeep/MiniMax-H3",
-   "kind": "release",
+   "model": "Aitherium/AitherZeal-35B-v2-PTQ1_0-MoTE",
+   "kind": "fine-tune",
    "repos": [
-    "DeepBeepMeep/MiniMax-H3"
+    "Aitherium/AitherZeal-35B-v2-PTQ1_0-MoTE"
    ],
-   "why": "Qwen3-VL-32B-Instruct/qwen3vl-32B-MiniMax-H3-Q4_K_M.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
+   "why": "no file of it has 2 bits per weight or more"
+  },
+  {
+   "model": "Aeonthic/Lumen-4-Exp-26B-A4B-it-qat-q4_0",
+   "kind": "fine-tune",
+   "repos": [
+    "Aeonthic/Lumen-4-Exp-26B-A4B-it-qat-q4_0-gguf"
+   ],
+   "why": "no file of it has 2 bits per weight or more"
+  },
+  {
+   "model": "RavichandranJ/Dolphin3-Cyber-8B",
+   "kind": "fine-tune",
+   "repos": [
+    "RavichandranJ/Dolphin3-Cyber-8B-GGUF"
+   ],
+   "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
   },
   {
    "model": "SyzygyResearch/Mach-2-Additive-Medium",
@@ -489,6 +495,14 @@
     "SyzygyResearch/Mach-2-Additive-Medium-GGUF"
    ],
    "why": "no file of it has 2 bits per weight or more"
+  },
+  {
+   "model": "DeepBeepMeep/MiniMax-H3",
+   "kind": "release",
+   "repos": [
+    "DeepBeepMeep/MiniMax-H3"
+   ],
+   "why": "Qwen3-VL-32B-Instruct/qwen3vl-32B-MiniMax-H3-Q4_K_M.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
   },
   {
    "model": "Maximilian228/Qwen3.8-Flash-Next-NVIDIA-NVFP4-Strata",
@@ -523,6 +537,14 @@
    "why": "no file of it has 2 bits per weight or more"
   },
   {
+   "model": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder",
+   "kind": "uncensored",
+   "repos": [
+    "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder-GGUF"
+   ],
+   "why": "DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
+  },
+  {
    "model": "Edge0/Edge0-145B-q3k",
    "kind": "fine-tune",
    "repos": [
@@ -531,12 +553,20 @@
    "why": "no file of it has 2 bits per weight or more"
   },
   {
-   "model": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder",
+   "model": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2",
    "kind": "uncensored",
    "repos": [
-    "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder-GGUF"
+    "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF"
    ],
-   "why": "DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf is not a language model's file: its header names no layers (a picture or video model, a draft head, or a header without its architecture)"
+   "why": "a GGUF upload with no model weights behind it, and its file has the shape of no release in the catalog"
+  },
+  {
+   "model": "soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4",
+   "kind": "uncensored",
+   "repos": [
+    "soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF"
+   ],
+   "why": "no file of it has 2 bits per weight or more"
   },
   {
    "model": "realrebelai/KREA-2_GGUFs",
